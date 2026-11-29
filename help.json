@@ -1670,5 +1670,13 @@
     "isSysImg" : true,
     "order" : 23,
     "question" : "Can Find go to a date?"
+  },
+  {
+    "answer" : "Yes, once you've downloaded the area. Boat Manager's maps are Apple Maps, and Apple keeps a downloaded area on your iPhone or iPad for any app's maps to use, Boat Manager's included.\n\nDownload it before you leave, while you still have a connection:\n1. Open Apple's Maps app.\n2. Tap your picture or initials, then Offline Maps, then Download New Map.\n3. Move and resize the box over the waters you'll cruise. The size of the download shows as you change it.\n4. Tap Download.\n\nIt's up to you how big an area to take: a larger one needs more space on the device. Offline Maps also lets you update downloaded maps, choose to download only on Wi-Fi, and delete areas you no longer need.\n\nWithout a downloaded area, the maps show only what was seen recently. Your logs, waypoints and positions are saved either way.",
+    "category" : "7. Waypoints",
+    "imageName" : "map",
+    "isSysImg" : true,
+    "order" : 9,
+    "question" : "Can I use the maps with no signal?"
   }
 ]
