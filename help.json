@@ -1128,7 +1128,7 @@
     "question" : "Can I share a voyage?"
   },
   {
-    "answer" : "Open the person's Crew record and tap Edit. Under Crew Sharing, tap Invite to Boat Manager…, choose the boat, their role and the email address or phone number they use for iCloud, then tap Invite. Send them the link it gives you.\n\nWhen they open it on their iPhone, iPad or Mac, the boat comes aboard their Boat Manager and stays in step with yours through iCloud. Their Crew record shows when they've joined.\n\nYou can also tap Share with Crew on the boat's Crew page and send the invitation from there. Link the person to their Crew record afterwards with Already Joined?.\n\nThe first time you share a boat, Boat Manager waits for iCloud to finish downloading. If it says it hasn't finished, keep it open and online and try again in a few minutes.",
+    "answer" : "Open the person's Crew record. Under Crew Sharing, tap Invite to Boat Manager…, choose the boat, their role and the email address or phone number they use for iCloud, then tap Invite. Send them the link it gives you.\n\nWhen they open it on their iPhone, iPad or Mac, the boat comes aboard their Boat Manager and stays in step with yours through iCloud. They're linked to their Crew record as they join, by the email or phone you invited them with, so they see only the boats you chose. Their Crew record shows when they've joined.\n\nChanges to their role or boats under Crew Sharing are saved as you make them, with a green tick to say so; there's nothing else to save.\n\nYou can also tap Share with Crew on the boat's Crew page and send the invitation from there. Link the person to their Crew record afterwards with Already Joined?.\n\nThe first time you share a boat, Boat Manager waits for iCloud to finish downloading. If it says it hasn't finished, keep it open and online and try again in a few minutes.",
     "category" : "6. Crew",
     "imageName" : "person.crop.circle.badge.plus",
     "isSysImg" : true,
@@ -1480,7 +1480,7 @@
     "question" : "What can Guided Reminder set?"
   },
   {
-    "answer" : "Yes, on the new screens. Say “Log a note in Boat Manager” and say the note. It goes on today's log with the time, and the position when there is one, without opening the app. “Add a note to the log in Boat Manager”, “Add to my log in Boat Manager” and “Write in the log in Boat Manager” work too. Keep Boat Manager in what you say, or Siri may put the note in Apple's Notes.\n\nEach Log Note button can be said as well: “Anchor down in Boat Manager”, “Log dolphins in Boat Manager”, “Bridge opening in Boat Manager”. It writes the line the button writes, sets the day's leaving or arriving as the button does, and asks aloud what the button asks, such as which bridge. Your own buttons under My Notes work the same way, hidden ones too. A button that opens something afterwards, a tank to fill or a to-do, has Siri tell you to add it in the app.\n\nIt's in the Shortcuts app and can go on the Action button. A log for today is made when there isn't one. On a boat shared with you, you need to write its log.",
+    "answer" : "Yes, on the new screens. Say “Log a note in Boat Manager” and say the note. It goes on today's log with the time, and the position when there is one, without opening the app. “Add a note to the log in Boat Manager”, “Add to my log in Boat Manager” and “Write in the log in Boat Manager” work too. Siri also knows Boat Manager as “the Log”, “Boat Log” and “Ship's Log”, so “Add a note to the Log” works. Keep one of those names in what you say, or Siri may put the note in Apple's Notes.\n\nEach Log Note button can be said as well: “Anchor down in Boat Manager”, “Log dolphins in Boat Manager”, “Bridge opening in Boat Manager”. It writes the line the button writes, sets the day's leaving or arriving as the button does, and asks aloud what the button asks, such as which bridge. Your own buttons under My Notes work the same way, hidden ones too. A button that opens something afterwards, a tank to fill or a to-do, has Siri tell you to add it in the app.\n\nIt's in the Shortcuts app and can go on the Action button. A log for today is made when there isn't one. On a boat shared with you, you need to write its log.",
     "category" : "5.3 Logs",
     "imageName" : "mic",
     "isSysImg" : true,
@@ -1678,5 +1678,37 @@
     "isSysImg" : true,
     "order" : 9,
     "question" : "Can I use the maps with no signal?"
+  },
+  {
+    "answer" : "Yes, on the new screens. Open a log entry, tap Speak at the bottom and say the day, for example: “Left Sebastian at ten past six, back at two thirty. Port 1204.3, starboard 1198.7. Sixty gallons at 4.20. Southeast ten to fifteen, two to three feet.” The words appear as they're heard, and you can correct them before tapping Use This.\n\nBoat Manager fills what it recognises: leaving and arriving times, engine and generator hours, fuel, its price and cost, water, pump-out, propane, wind, seas, weather, visibility, barometer, distance and who was aboard. A list at the top of the form shows each one with the words it came from. Everything you said also goes into the narrative.\n\nEngine hours are checked against the last reading. One lower than the last, or more hours than have passed since, is marked and not filled; a number that looks a decimal point out is offered both ways. A time without a.m. or p.m. is read as a boating day: 6 to 11 in the morning, 1 to 5 in the afternoon. A field you've already typed in is left alone.\n\nWhere your iPhone or iPad can, it listens on the device itself, with no connection; otherwise Apple's speech service needs one. No recording is kept, and nothing is saved until you save the entry. Boat Manager asks for the microphone and speech recognition the first time.",
+    "category" : "5.3 Logs",
+    "imageName" : "waveform",
+    "isSysImg" : true,
+    "order" : 109,
+    "question" : "Can I speak a log entry?"
+  },
+  {
+    "answer" : "Add stops to the day's log entry. Under Stops, tap Add Stop and choose a waypoint, drop a pin, type a position, or just give it a name. A time and a note are optional.\n\nStops go between From and Port in the order you add them, so a day that leaves and returns to the same marina reads “Vero Beach → Sebastian Inlet → Vero Beach”. They show on the entry's chart as numbered pins, in Find, and in printed and exported logs, and the day's worked-out distance goes through them.",
+    "category" : "5.3 Logs",
+    "imageName" : "mappin.and.ellipse",
+    "isSysImg" : true,
+    "order" : 110,
+    "question" : "How do I record where I stopped on a day out?"
+  },
+  {
+    "answer" : "Open the engine in Gear. The Last Done card at the top lists its main jobs, each with when it was last done, how long ago, and when it's next due; tap one to see that day's log. Choose Jobs… sets which jobs the card shows.\n\nThe equipment's Logbook can be searched and filtered: Oil, Filters, Fuel, Cooling, Zincs and Belts. Checks are left out of the filters, so “Oil” finds oil changes, not every level check.\n\nIn Upkeep, All Jobs can be searched and sorted by Due First, Last Done or A to Z; swipe a job to pin it to the top.\n\nA job you logged before the equipment was in Boat Manager can be tied to it: on the equipment's Logbook, tap Add from the Log and tick the job.",
+    "category" : "8. Maintenance",
+    "imageName" : "clock.arrow.circlepath",
+    "isSysImg" : true,
+    "order" : 20,
+    "question" : "When did I last change the oil?"
+  },
+  {
+    "answer" : "Log one check for both engines: in Log Maintenance, choose the job and tick both engines under Equipment. Turn on Added Oil (or Added Coolant), and a quantity appears for each engine. Put 0 for an engine that took none.\n\nOn saving, each engine gets its own entry with what it took, so each engine's Logbook shows its own top-ups and the warning about frequent top-ups counts that engine only. Costs and spares stay on the first entry, so nothing is counted twice.",
+    "category" : "8. Maintenance",
+    "imageName" : "drop",
+    "isSysImg" : true,
+    "order" : 21,
+    "question" : "I added oil to both engines. How do I log it?"
   }
 ]
