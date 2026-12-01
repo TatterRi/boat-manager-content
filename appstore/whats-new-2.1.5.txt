@@ -25,4 +25,4 @@ FURTHER AFIELD
 Tide places in the Bahamas and the Caribbean show their own country and clock, and Canada's waves come from Environment Canada. Sea time for a licence adds RYA Yachtmaster Coastal beside Offshore, and the captain can correct a day's night hours and tidal waters.
 
 SMALLER THINGS
-Money amounts type correctly wherever the cursor is. Show and Find have a ✕ to close them. A boat's specs leave out papers you've set aside, and Fuel Consumption opens the log's own Burn against Speed.
+Money amounts type correctly wherever the cursor is. Show and Find have a close button. A boat's specs leave out papers you've set aside, and Fuel Consumption opens the log's own Burn against Speed.
