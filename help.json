@@ -1710,5 +1710,37 @@
     "isSysImg" : true,
     "order" : 21,
     "question" : "I added oil to both engines. How do I log it?"
+  },
+  {
+    "answer" : "Start Work takes you through upkeep jobs one at a time, on a dark screen made for the engine room. It's on the new screens.\n\nTo begin: tap Start Work on the Upkeep Dashboard and choose where you're working, or open a piece of equipment in Gear and tap Start Work Here. Upkeep's + has it too.\n\nBefore you go down, one page gets you ready:\n• Tick the jobs you mean to do. Those overdue or due soon are listed.\n• Take With You lists the parts and tools those jobs need. Tick each as it goes in the bag. Add What's Short to the Shopping List adds any part you don't have enough of.\n• Read the Hours: check the engine hours at the helm on the way past. Each job you mark done is logged at these hours.\n• Before You Start lists each job's own reminders, such as battery switch off or seacock closed.\n\nThen tap Start. Each job has its own screen with its parts, tools, steps and, where a manual is attached, a Manual button that opens at the page. Along the bottom are the Torch, Stop or skip, and Done. Done logs the job, as Log It Now would, and moves to the next. The bars at the top show how far you are; tap them for the whole list. The type button at the top makes the type larger, for when the phone is propped up out of reach.\n\nWhile you work:\n• Note keeps a note on the job when it's marked done.\n• Found Something makes a to-do on that equipment, for the chafed hose or weeping clamp you spot.\n• Had to Go Back For records the tool you had to climb out for, and puts it on that job's list for next time.\n\nAfter the last job, Before You Leave lists what to check on the way out, what was done and what was skipped.",
+    "category" : "5.4 Upkeep",
+    "imageName" : "wrench.and.screwdriver",
+    "isSysImg" : true,
+    "order" : 13,
+    "question" : "What is Start Work?"
+  },
+  {
+    "answer" : "Yes. On the work screen, tap the microphone at the top to turn voice commands on. The first time, your device asks to use the microphone and speech recognition. Nothing is recorded or kept.\n\nSay a command by itself, as a short phrase:\n• “Done” marks the job done and logs it.\n• “Next” and “back” move between jobs.\n• “Skip” passes over the job, and “stop” or “cancel” stops it part way.\n• “Undo” takes back the last Done.\n• “Read the steps”, “parts”, “part number” and “tools” read them aloud.\n• “What's next?” or “repeat” says the job again.\n• “Torch on” and “torch off”, or “light on” and “light off”.\n• “Note”, then what you want kept: “Note the aft clamp is weeping.”\n• “Stop listening” turns the microphone off.\n\nOnly a phrase that is a command does anything, so talking while you work is safe: “I'm nearly done with this one” is ignored. A phrase it heard but didn't take as a command shows on the screen for a moment.\n\nIt works best with the engines off. Every command has a button that does the same.",
+    "category" : "5.4 Upkeep",
+    "imageName" : "mic",
+    "isSysImg" : true,
+    "order" : 14,
+    "question" : "Can I use Start Work by voice?"
+  },
+  {
+    "answer" : "In Start Work, tap Stop or skip, at the bottom left of the job, and choose why:\n• Stopped part way leaves the job due and makes a to-do on the equipment, “Finish:” and the job's name, so it isn't forgotten.\n• No part puts what's short on the Shopping List and leaves the job due.\n• Not needed restarts the job's interval from today, as a skipped job does.\n• The other reasons leave it due.\n\nBy voice, say “stop”, “cancel” or “give up”.\n\nA job you marked Done by mistake can be taken back while Start Work is open: go back to it and tap Not done.",
+    "category" : "5.4 Upkeep",
+    "imageName" : "stop.circle",
+    "isSysImg" : true,
+    "order" : 15,
+    "question" : "What if I have to stop a job part way?"
+  },
+  {
+    "answer" : "Open the job's page, from the Upkeep Dashboard or the equipment's page in Gear, and tap Tools and Safety. There you can list:\n• Tools, one a line: the special wrench, the drain pan, rags. Start Work puts them on the list to take with you.\n• Before you start, one a line, from the maker's manual: battery switch off, close the seacock, engine cool.\n• Before you leave it: seacock open, filler cap on, run it and check for leaks.\n• Engine Running for This Job, for a job such as checking the transmission oil level. Start Work puts it last on its equipment, so the engine is started once.\n\nThese are reminders only; the maker's manual governs.\n\nYou don't have to fill them in ahead of time. In Start Work, Had to Go Back For adds a tool to the job's list as you find you need it.",
+    "category" : "8. Maintenance",
+    "imageName" : "hammer",
+    "isSysImg" : true,
+    "order" : 22,
+    "question" : "How do I list the tools a job needs?"
   }
 ]
