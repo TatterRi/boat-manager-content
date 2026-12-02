@@ -1,0 +1,28 @@
+Speak a log entry and the form fills itself; Start Work takes you through upkeep in the engine room a job at a time, by voice if your hands are full; stops on a day out; when each job was last done; and oil for each engine.
+
+SPEAK AN ENTRY
+Tap Speak in a log entry and say the day: “Left Sebastian at ten past six, back at two thirty. Port 1204.3, starboard 1198.7. Sixty gallons at 4.20.” Times, engine hours, fuel, water, wind and seas fill the form for you to check, with the words each came from. A reading lower than the last, or more hours than have passed, is marked, never filled. Heard on your device where it can be, with no connection, and nothing is saved until you save the entry. “Add a note to the Log” now reaches Siri too.
+
+STOPS ON A DAY OUT
+A day that starts and ends at the same port can list where you went: add stops between From and Port, each a waypoint, a pin or just a name, with a time and a note if you like. They show in the log's title, on the entry's chart and in Find, and the day's distance goes through them.
+
+WHEN WAS IT LAST DONE?
+Each piece of equipment opens with a Last Done card: its main jobs, when each was last done and when it's due. Its Logbook can be searched and filtered (oil, filters, fuel, cooling, zincs, belts), and Add from the Log ties a job you logged before to it. All Jobs has search, sorting and pins.
+
+START WORK
+For the engine room. Start Work, on the Upkeep dashboard and on each piece of equipment, lists what to take with you (the parts and tools each job needs), then shows one job at a time on a dark screen: its steps, parts and manual page, a torch button and a big Done. Turn on voice commands and say “done”, “next” or “read the steps” with your hands full. Had to Go Back For puts the tool you forgot on that job's list for next time, and a job stopped part way becomes a to-do to finish.
+
+OIL FOR EACH ENGINE
+Check the oil or coolant on both engines and add some: Log Maintenance asks how much each engine took and keeps an entry for each, so each engine's own history shows what it uses.
+
+SHARING WITH CREW
+Someone you invite by email or phone is linked to their Crew card as soon as they join, so they see only the boats you chose, and the welcome names the right boat. A change to their role or boats shows a tick once it's saved, and stays on hand in Edit. Due Soon is set on the boat, so you and your crew see the same, and crew pick from the boat's own people, places and jobs. Report Aboard is gone: who was aboard is the log's crew.
+
+LOG NOTE ON THE BAR
+Pin a Log Note button to the bottom bar, and “Dolphins” or “Bridge opening” is one tap away.
+
+FURTHER AFIELD
+Tide places in the Bahamas and the Caribbean show their own country and clock, and Canada's waves come from Environment Canada. Sea time for a licence adds RYA Yachtmaster Coastal beside Offshore, and the captain can correct a day's night hours and tidal waters.
+
+SMALLER THINGS
+Money amounts type correctly wherever the cursor is. Show and Find have a close button. A boat's specs leave out papers you've set aside, and Fuel Consumption opens the log's own Burn against Speed.

@@ -1,0 +1,1 @@
+New: speak a log entry and it fills the form. Start Work takes you through engine-room jobs one at a time, by voice. Stops on a day out, and Last Done.

@@ -1128,7 +1128,7 @@
     "question" : "Can I share a voyage?"
   },
   {
-    "answer" : "Open the person's Crew record and tap Edit. Under Crew Sharing, tap Invite to Boat Manager…, choose the boat, their role and the email address or phone number they use for iCloud, then tap Invite. Send them the link it gives you.\n\nWhen they open it on their iPhone, iPad or Mac, the boat comes aboard their Boat Manager and stays in step with yours through iCloud. Their Crew record shows when they've joined.\n\nYou can also tap Share with Crew on the boat's Crew page and send the invitation from there. Link the person to their Crew record afterwards with Already Joined?.\n\nThe first time you share a boat, Boat Manager waits for iCloud to finish downloading. If it says it hasn't finished, keep it open and online and try again in a few minutes.",
+    "answer" : "Open the person's Crew record. Under Crew Sharing, tap Invite to Boat Manager…, choose the boat, their role and the email address or phone number they use for iCloud, then tap Invite. Send them the link it gives you.\n\nWhen they open it on their iPhone, iPad or Mac, the boat comes aboard their Boat Manager and stays in step with yours through iCloud. They're linked to their Crew record as they join, by the email or phone you invited them with, so they see only the boats you chose. Their Crew record shows when they've joined.\n\nChanges to their role or boats under Crew Sharing are saved as you make them, with a green tick to say so; there's nothing else to save.\n\nYou can also tap Share with Crew on the boat's Crew page and send the invitation from there. Link the person to their Crew record afterwards with Already Joined?.\n\nThe first time you share a boat, Boat Manager waits for iCloud to finish downloading. If it says it hasn't finished, keep it open and online and try again in a few minutes.",
     "category" : "6. Crew",
     "imageName" : "person.crop.circle.badge.plus",
     "isSysImg" : true,
@@ -1480,7 +1480,7 @@
     "question" : "What can Guided Reminder set?"
   },
   {
-    "answer" : "Yes, on the new screens. Say “Log a note in Boat Manager” and say the note. It goes on today's log with the time, and the position when there is one, without opening the app. “Add a note to the log in Boat Manager”, “Add to my log in Boat Manager” and “Write in the log in Boat Manager” work too. Keep Boat Manager in what you say, or Siri may put the note in Apple's Notes.\n\nEach Log Note button can be said as well: “Anchor down in Boat Manager”, “Log dolphins in Boat Manager”, “Bridge opening in Boat Manager”. It writes the line the button writes, sets the day's leaving or arriving as the button does, and asks aloud what the button asks, such as which bridge. Your own buttons under My Notes work the same way, hidden ones too. A button that opens something afterwards, a tank to fill or a to-do, has Siri tell you to add it in the app.\n\nIt's in the Shortcuts app and can go on the Action button. A log for today is made when there isn't one. On a boat shared with you, you need to write its log.",
+    "answer" : "Yes, on the new screens. Say “Log a note in Boat Manager” and say the note. It goes on today's log with the time, and the position when there is one, without opening the app. “Add a note to the log in Boat Manager”, “Add to my log in Boat Manager” and “Write in the log in Boat Manager” work too. Siri also knows Boat Manager as “the Log”, “Boat Log” and “Ship's Log”, so “Add a note to the Log” and “Add an entry to the Log” work. Keep one of those names in what you say, or Siri may put the note in Apple's Notes.\n\nEach Log Note button can be said as well: “Anchor down in Boat Manager”, “Log dolphins in Boat Manager”, “Bridge opening in Boat Manager”. It writes the line the button writes, sets the day's leaving or arriving as the button does, and asks aloud what the button asks, such as which bridge. Your own buttons under My Notes work the same way, hidden ones too. A button that opens something afterwards, a tank to fill or a to-do, has Siri tell you to add it in the app.\n\nIt's in the Shortcuts app and can go on the Action button. A log for today is made when there isn't one. On a boat shared with you, you need to write its log.",
     "category" : "5.3 Logs",
     "imageName" : "mic",
     "isSysImg" : true,
@@ -1670,5 +1670,77 @@
     "isSysImg" : true,
     "order" : 23,
     "question" : "Can Find go to a date?"
+  },
+  {
+    "answer" : "Yes, once you've downloaded the area. Boat Manager's maps are Apple Maps, and Apple keeps a downloaded area on your iPhone or iPad for any app's maps to use, Boat Manager's included.\n\nDownload it before you leave, while you still have a connection:\n1. Open Apple's Maps app.\n2. Tap your picture or initials, then Offline Maps, then Download New Map.\n3. Move and resize the box over the waters you'll cruise. The size of the download shows as you change it.\n4. Tap Download.\n\nIt's up to you how big an area to take: a larger one needs more space on the device. Offline Maps also lets you update downloaded maps, choose to download only on Wi-Fi, and delete areas you no longer need.\n\nWithout a downloaded area, the maps show only what was seen recently. Your logs, waypoints and positions are saved either way.",
+    "category" : "7. Waypoints",
+    "imageName" : "map",
+    "isSysImg" : true,
+    "order" : 9,
+    "question" : "Can I use the maps with no signal?"
+  },
+  {
+    "answer" : "Yes, on the new screens. Open a log entry, tap Speak at the bottom and say the day, for example: “Left Sebastian at ten past six, back at two thirty. Port 1204.3, starboard 1198.7. Sixty gallons at 4.20. Southeast ten to fifteen, two to three feet.” The words appear as they're heard, and you can correct them before tapping Use This.\n\nBoat Manager fills what it recognises: leaving and arriving times, engine and generator hours, fuel, its price and cost, water, pump-out, propane, wind, seas, weather, visibility, barometer, distance and who was aboard. A list at the top of the form shows each one with the words it came from. Everything you said also goes into the narrative.\n\nEngine hours are checked against the last reading. One lower than the last, or more hours than have passed since, is marked and not filled; a number that looks a decimal point out is offered both ways. A time without a.m. or p.m. is read as a boating day: 6 to 11 in the morning, 1 to 5 in the afternoon. A field you've already typed in is left alone.\n\nWhere your iPhone or iPad can, it listens on the device itself, with no connection; otherwise Apple's speech service needs one. No recording is kept, and nothing is saved until you save the entry. Boat Manager asks for the microphone and speech recognition the first time.",
+    "category" : "5.3 Logs",
+    "imageName" : "waveform",
+    "isSysImg" : true,
+    "order" : 109,
+    "question" : "Can I speak a log entry?"
+  },
+  {
+    "answer" : "Add stops to the day's log entry. Under Stops, tap Add Stop and choose a waypoint, drop a pin, type a position, or just give it a name. A time and a note are optional.\n\nStops go between From and Port in the order you add them, so a day that leaves and returns to the same marina reads “Vero Beach → Sebastian Inlet → Vero Beach”. They show on the entry's chart as numbered pins, in Find, and in printed and exported logs, and the day's worked-out distance goes through them.",
+    "category" : "5.3 Logs",
+    "imageName" : "mappin.and.ellipse",
+    "isSysImg" : true,
+    "order" : 110,
+    "question" : "How do I record where I stopped on a day out?"
+  },
+  {
+    "answer" : "Open the engine in Gear. The Last Done card at the top lists its main jobs, each with when it was last done, how long ago, and when it's next due; tap one to see that day's log. Choose Jobs… sets which jobs the card shows.\n\nThe equipment's Logbook can be searched and filtered: Oil, Filters, Fuel, Cooling, Zincs and Belts. Checks are left out of the filters, so “Oil” finds oil changes, not every level check.\n\nIn Upkeep, All Jobs can be searched and sorted by Due First, Last Done or A to Z; swipe a job to pin it to the top.\n\nA job you logged before the equipment was in Boat Manager can be tied to it: on the equipment's Logbook, tap Add from the Log and tick the job.",
+    "category" : "8. Maintenance",
+    "imageName" : "clock.arrow.circlepath",
+    "isSysImg" : true,
+    "order" : 20,
+    "question" : "When did I last change the oil?"
+  },
+  {
+    "answer" : "Log one check for both engines: in Log Maintenance, choose the job and tick both engines under Equipment. Turn on Added Oil (or Added Coolant), and a quantity appears for each engine. Put 0 for an engine that took none.\n\nOn saving, each engine gets its own entry with what it took, so each engine's Logbook shows its own top-ups and the warning about frequent top-ups counts that engine only. Costs and spares stay on the first entry, so nothing is counted twice.",
+    "category" : "8. Maintenance",
+    "imageName" : "drop",
+    "isSysImg" : true,
+    "order" : 21,
+    "question" : "I added oil to both engines. How do I log it?"
+  },
+  {
+    "answer" : "Start Work takes you through upkeep jobs one at a time, on a dark screen made for the engine room. It's on the new screens.\n\nTo begin: tap Start Work on the Upkeep Dashboard and choose where you're working, or open a piece of equipment in Gear and tap Start Work Here. Upkeep's + has it too.\n\nBefore you go down, one page gets you ready:\n• Tick the jobs you mean to do. Those overdue or due soon are listed.\n• Take With You lists the parts and tools those jobs need. Tick each as it goes in the bag. Add What's Short to the Shopping List adds any part you don't have enough of.\n• Read the Hours: check the engine hours at the helm on the way past. Each job you mark done is logged at these hours.\n• Before You Start lists each job's own reminders, such as battery switch off or seacock closed.\n\nThen tap Start. Each job has its own screen with its parts, tools, steps and, where a manual is attached, a Manual button that opens at the page. Along the bottom are the Torch, Stop or skip, and Done. Done logs the job, as Log It Now would, and moves to the next. The bars at the top show how far you are; tap them for the whole list. The type button at the top makes the type larger, for when the phone is propped up out of reach.\n\nWhile you work:\n• Note keeps a note on the job when it's marked done.\n• Found Something makes a to-do on that equipment, for the chafed hose or weeping clamp you spot.\n• Had to Go Back For records the tool you had to climb out for, and puts it on that job's list for next time.\n\nAfter the last job, Before You Leave lists what to check on the way out, what was done and what was skipped.",
+    "category" : "5.4 Upkeep",
+    "imageName" : "wrench.and.screwdriver",
+    "isSysImg" : true,
+    "order" : 13,
+    "question" : "What is Start Work?"
+  },
+  {
+    "answer" : "Yes. On the work screen, tap the microphone at the top to turn voice commands on. The first time, your device asks to use the microphone and speech recognition. Nothing is recorded or kept.\n\nSay a command by itself, as a short phrase:\n• “Done” marks the job done and logs it.\n• “Next” and “back” move between jobs.\n• “Skip” passes over the job, and “stop” or “cancel” stops it part way.\n• “Undo” takes back the last Done.\n• “Read the steps”, “parts”, “part number” and “tools” read them aloud.\n• “What's next?” or “repeat” says the job again.\n• “Torch on” and “torch off”, or “light on” and “light off”.\n• “Note”, then what you want kept: “Note the aft clamp is weeping.”\n• “Stop listening” turns the microphone off.\n\nOnly a phrase that is a command does anything, so talking while you work is safe: “I'm nearly done with this one” is ignored. A phrase it heard but didn't take as a command shows on the screen for a moment.\n\nIt works best with the engines off. Every command has a button that does the same.",
+    "category" : "5.4 Upkeep",
+    "imageName" : "mic",
+    "isSysImg" : true,
+    "order" : 14,
+    "question" : "Can I use Start Work by voice?"
+  },
+  {
+    "answer" : "In Start Work, tap Stop or skip, at the bottom left of the job, and choose why:\n• Stopped part way leaves the job due and makes a to-do on the equipment, “Finish:” and the job's name, so it isn't forgotten.\n• No part puts what's short on the Shopping List and leaves the job due.\n• Not needed restarts the job's interval from today, as a skipped job does.\n• The other reasons leave it due.\n\nBy voice, say “stop”, “cancel” or “give up”.\n\nA job you marked Done by mistake can be taken back while Start Work is open: go back to it and tap Not done.",
+    "category" : "5.4 Upkeep",
+    "imageName" : "stop.circle",
+    "isSysImg" : true,
+    "order" : 15,
+    "question" : "What if I have to stop a job part way?"
+  },
+  {
+    "answer" : "Open the job's page, from the Upkeep Dashboard or the equipment's page in Gear, and tap Tools and Safety. There you can list:\n• Tools, one a line: the special wrench, the drain pan, rags. Start Work puts them on the list to take with you.\n• Before you start, one a line, from the maker's manual: battery switch off, close the seacock, engine cool.\n• Before you leave it: seacock open, filler cap on, run it and check for leaks.\n• Engine Running for This Job, for a job such as checking the transmission oil level. Start Work puts it last on its equipment, so the engine is started once.\n\nThese are reminders only; the maker's manual governs.\n\nYou don't have to fill them in ahead of time. In Start Work, Had to Go Back For adds a tool to the job's list as you find you need it.",
+    "category" : "8. Maintenance",
+    "imageName" : "hammer",
+    "isSysImg" : true,
+    "order" : 22,
+    "question" : "How do I list the tools a job needs?"
   }
 ]
