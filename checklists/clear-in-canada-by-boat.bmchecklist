@@ -1,0 +1,80 @@
+{
+  "format": 1,
+  "id": "clear-in-canada-by-boat",
+  "version": 1,
+  "title": "Clearing In: Canada by Boat",
+  "notes": "Arriving in Canadian waters from the US or elsewhere. Rules change: check the CBSA's \"Reporting requirements for private boat operators\" page before you go.",
+  "source": "Canada Border Services Agency (cbsa-asfc.gc.ca), checked 5 Dec 2026",
+  "tags": [
+    "clearing in",
+    "customs",
+    "canada",
+    "cbsa",
+    "border"
+  ],
+  "steps": [
+    {
+      "section": "Before You Go",
+      "name": "Pick a marine port of entry or telephone reporting site",
+      "howTo": "Use the CBSA's reporting site locator. Stopping anywhere else first, even to refuel, is not allowed."
+    },
+    {
+      "section": "Before You Go",
+      "name": "Passports or NEXUS cards for everyone aboard",
+      "howTo": "Visitors who need one also need a visa or eTA for Canada."
+    },
+    {
+      "section": "Before You Go",
+      "name": "Boat papers aboard",
+      "howTo": "Registration or documentation, and proof of ownership."
+    },
+    {
+      "section": "Before You Go",
+      "name": "Check what you carry",
+      "howTo": "Alcohol and tobacco limits, fresh food rules, and money over CAN$10,000. Firearms need declaring and many are prohibited. Never bring cannabis across the border."
+    },
+    {
+      "section": "Before You Go",
+      "name": "Pets' rabies certificates",
+      "allowsNA": true
+    },
+    {
+      "section": "Before You Go",
+      "name": "Canadian courtesy flag and Q flag ready",
+      "allowsNA": true
+    },
+    {
+      "section": "On Arrival",
+      "name": "Go straight to the reporting site; no one else boards or goes ashore"
+    },
+    {
+      "section": "On Arrival",
+      "name": "Captain alone goes ashore to report",
+      "howTo": "Call the Telephone Reporting Centre on 1-888-226-7277 from the site's phone, or follow the site's posted instructions. Everyone else stays aboard until entry is authorised."
+    },
+    {
+      "section": "On Arrival",
+      "name": "Declare everyone, the boat and the goods aboard"
+    },
+    {
+      "section": "On Arrival",
+      "name": "Write down the report number",
+      "howTo": "Keep it with the boat's papers; you may be asked for it later."
+    },
+    {
+      "section": "On Arrival",
+      "name": "Wait if told an officer will come",
+      "howTo": "Stay aboard until cleared."
+    },
+    {
+      "section": "After",
+      "name": "Q flag down, Canadian courtesy flag up",
+      "allowsNA": true
+    },
+    {
+      "section": "After",
+      "name": "Log the clearance",
+      "howTo": "Port, time and report number in the day's log."
+    }
+  ]
+}

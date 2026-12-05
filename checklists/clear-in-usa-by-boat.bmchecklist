@@ -1,0 +1,80 @@
+{
+  "format": 1,
+  "id": "clear-in-usa-by-boat",
+  "version": 1,
+  "title": "Clearing In: the USA by Boat",
+  "notes": "Arriving in the US from Canada, the Bahamas or abroad. Check CBP's \"Pleasure Boats\" pages for your area before you go: how to report differs by port.",
+  "source": "US Customs and Border Protection (cbp.gov), checked 5 Dec 2026",
+  "tags": [
+    "clearing in",
+    "customs",
+    "usa",
+    "cbp",
+    "roam",
+    "border",
+    "bahamas",
+    "canada"
+  ],
+  "steps": [
+    {
+      "section": "Before You Go",
+      "name": "CBP user fee decal bought",
+      "howTo": "Boats 30 ft and longer need the year's decal; buy it online before you leave.",
+      "allowsNA": true
+    },
+    {
+      "section": "Before You Go",
+      "name": "CBP ROAM app set up",
+      "howTo": "Free, with a login.gov account. Check your arrival port takes ROAM reports; if not, have its phone number."
+    },
+    {
+      "section": "Before You Go",
+      "name": "Passports for everyone aboard",
+      "howTo": "Visitors arriving on a private boat need a visa: the visa waiver (ESTA) doesn't cover private vessels."
+    },
+    {
+      "section": "Before You Go",
+      "name": "Cruising licence, for a foreign boat",
+      "howTo": "Boats from some countries can get one; others clear in at each port.",
+      "allowsNA": true
+    },
+    {
+      "section": "Before You Go",
+      "name": "Fresh food, meat and plants",
+      "howTo": "Many fresh fruits, vegetables and meats are not allowed in. Eat or bin them before arrival."
+    },
+    {
+      "section": "Before You Go",
+      "name": "Q flag ready",
+      "allowsNA": true
+    },
+    {
+      "section": "On Arrival",
+      "name": "Report on arrival, before anyone goes ashore",
+      "howTo": "By CBP ROAM or by phoning the port. Have the boat's name or number, the decal number, your location and a contact number."
+    },
+    {
+      "section": "On Arrival",
+      "name": "Everyone stays aboard until cleared",
+      "howTo": "Unless CBP tells the captain to come in."
+    },
+    {
+      "section": "On Arrival",
+      "name": "Video call or in-person inspection if asked"
+    },
+    {
+      "section": "On Arrival",
+      "name": "Write down the clearance or report number"
+    },
+    {
+      "section": "After",
+      "name": "Q flag down",
+      "allowsNA": true
+    },
+    {
+      "section": "After",
+      "name": "Log the clearance",
+      "howTo": "Port, time and report number in the day's log."
+    }
+  ]
+}

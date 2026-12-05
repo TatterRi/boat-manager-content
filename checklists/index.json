@@ -1,4 +1,80 @@
 {
-  "checklists" : [],
+  "checklists" : [
+    {
+      "added" : "2026-12-05",
+      "file" : "clear-in-bahamas.bmchecklist",
+      "format" : 1,
+      "id" : "clear-in-bahamas",
+      "source" : "Bahamas Customs Department (bahamascustoms.gov.bs), checked 5 Dec 2026",
+      "steps" : 16,
+      "tags" : [
+        "clearing in",
+        "customs",
+        "bahamas",
+        "click2clear",
+        "cruising permit",
+        "caribbean"
+      ],
+      "title" : "Clearing In: the Bahamas",
+      "version" : 1
+    },
+    {
+      "added" : "2026-12-05",
+      "file" : "clear-in-canada-by-boat.bmchecklist",
+      "format" : 1,
+      "id" : "clear-in-canada-by-boat",
+      "source" : "Canada Border Services Agency (cbsa-asfc.gc.ca), checked 5 Dec 2026",
+      "steps" : 13,
+      "tags" : [
+        "clearing in",
+        "customs",
+        "canada",
+        "cbsa",
+        "border"
+      ],
+      "title" : "Clearing In: Canada by Boat",
+      "version" : 1
+    },
+    {
+      "added" : "2026-12-05",
+      "file" : "clear-in-usa-by-boat.bmchecklist",
+      "format" : 1,
+      "id" : "clear-in-usa-by-boat",
+      "source" : "US Customs and Border Protection (cbp.gov), checked 5 Dec 2026",
+      "steps" : 12,
+      "tags" : [
+        "clearing in",
+        "customs",
+        "usa",
+        "cbp",
+        "roam",
+        "border",
+        "bahamas",
+        "canada"
+      ],
+      "title" : "Clearing In: the USA by Boat",
+      "version" : 1
+    },
+    {
+      "added" : "2026-12-05",
+      "file" : "uk-to-europe-by-boat.bmchecklist",
+      "format" : 1,
+      "id" : "uk-to-europe-by-boat",
+      "source" : "RYA and GOV.UK guidance, checked 5 Dec 2026",
+      "steps" : 18,
+      "tags" : [
+        "clearing out",
+        "clearing in",
+        "customs",
+        "uk",
+        "europe",
+        "schengen",
+        "ees",
+        "brexit"
+      ],
+      "title" : "Clearing Out: the UK to Europe",
+      "version" : 1
+    }
+  ],
   "format" : 1
 }
