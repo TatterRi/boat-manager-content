@@ -1,0 +1,25 @@
+Share the words of an email or a note into Boat Manager and say what they are. Find a Book and Find a Checklist bring makers' schedules and clearing-in checklists without an update. Up to five engines, and a chart on Show.
+
+SHARE AN EMAIL'S WORDS
+Select the part of an email or a note you want, tap Share and choose Boat Manager. Say what it is: a to-do or several, shopping list items, an expense, a paper, a note on a piece of equipment, a new spare, tool or piece of equipment, a voyage stop's note, or a checklist. The words fill the form or a list to check, and nothing is saved until you've checked it.
+
+FIND A BOOK
+Find a Book, on the Library's +, lists makers' maintenance schedules kept online, those that fit your equipment first. New and corrected books arrive without an app update, and Update the Book brings a correction in. A book's manual is chosen on its page, from the papers aboard first, and the wrong one can be changed.
+
+FIND A CHECKLIST
+Find a Checklist, on the Checklists +, has checklists kept online: clearing in to Canada, the USA and the Bahamas, and from the UK to Europe. Share any checklist as a file for another owner to add.
+
+UP TO FIVE ENGINES
+Three, four and five engines: the outer two use the log's port and starboard hours and each one between has its own hour meter, in the log, on the Helm and in Update Engine Hours. What's Aboard sets up one to five outboards with their jobs, and an engine's page links its maker's owner's manuals.
+
+SERVICES FROM THE BOOK
+A book's column of two or more jobs is a service checklist, and a new engine gets its first service (such as the first 20 hours) as a checklist of its own.
+
+OVERDUE
+When a float plan is past due with no arrival logged, the Helm shows an Overdue card in red. Tap it to log the arrival and close the plan.
+
+WHERE WE ARE ON SHOW
+Show's Where We Are puts the boat on a chart at her last logged position, with What's Here, and you can hold anywhere on the chart to see what's there.
+
+SMALLER THINGS
+The Expenses overview shows a capital fund, 2% of the insured value a year unless you set your own in This Boat. The hurricane plan's insurer, policy and named-storm terms start from Specs. Read My Manual reads charts where each column gives its own interval. Tackle shows the fishing figure in Papers.
