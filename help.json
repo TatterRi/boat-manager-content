@@ -176,7 +176,7 @@
     "question" : "Attachments"
   },
   {
-    "answer" : "Yes. From Files, Photos, Mail or anywhere with a Share button, choose Boat Manager. The app opens with the file ready to save and asks what to attach it to:\n\n• Boat Document — filed with the boat's papers.\n• New ToDo — a new to-do with the picture attached.\n• Expense — a receipt or invoice with its cost (see Where do I file a receipt or invoice?).\n• Equipment, Maintenance Task, Waypoint or Crew — attached to one you pick.\n\nPDFs and images are accepted.",
+    "answer" : "Yes. From Files, Photos, Mail or anywhere with a Share button, choose Boat Manager. The app opens with the file ready to save and asks what to attach it to:\n\n• Boat Document — filed with the boat's papers.\n• New ToDo — a new to-do with the picture attached.\n• Expense — a receipt or invoice with its cost (see Where do I file a receipt or invoice?).\n• Equipment, Maintenance Task, Waypoint or Crew — attached to one you pick.\n\nPDFs, pictures, contact cards and text are accepted. Text, such as words selected in an email or a note, is asked about first: a to-do or several, shopping list items, an expense, a paper, a note on equipment, a new spare, tool or equipment, a voyage stop's note or a checklist (see How do I get an email into Boat Manager?).",
     "category" : "2. First Use",
     "imageName" : "square.and.arrow.down",
     "isSysImg" : true,
@@ -1742,5 +1742,13 @@
     "isSysImg" : true,
     "order" : 22,
     "question" : "How do I list the tools a job needs?"
+  },
+  {
+    "answer" : "Four ways, with no account and no forwarding address: the email stays in your own iCloud.\n\n• Its words: select the part you want in Mail (a booking's dates, a gate code, an order), tap Share and choose Boat Manager. Boat Manager shows the words, to trim if you like, and asks what they are:\n  – A To-Do: the subject or first line as its title, the words as its notes.\n  – Several To-Dos: one a line, each ticked to keep before they're added.\n  – Shopping List Items: one a line, ticked the same way; \"2 x\" or \"x2\" on a line says how many.\n  – An Expense: the amount, date and who was paid read from the words, which are kept as its receipt.\n  – A Paper: kept in Papers as text, to link to equipment, crew or a place.\n  – A Note on Equipment: the words, dated, added below the notes of the equipment you pick, shown as they'll read before you save.\n  – A Spare, Tool or Equipment: a new one, with its name, maker, model, part number and price filled in where the words have them, and the words in its notes. The captain's, as Gear's + is.\n  – A Voyage Stop's Note: added below the note of the stop you pick, for arrival details or a booking number.\n  – A Checklist: each line a step, read as Read a Checklist reads pasted text.\n  Only the choices you can use on that boat are shown.\n  Each opens its usual form or a list to check, so nothing is saved until you have checked it.\n• An attachment: touch and hold the PDF or picture in the email, tap Share and choose Boat Manager.\n• The whole email on iPhone or iPad: from the Reply button's menu choose Print, pinch the preview open with two fingers, tap Share and choose Boat Manager. It arrives as a PDF.\n• The whole email on the Mac: File › Print › PDF › Boat Manager, once added (see Can I file a PDF or an email from another app?).\n\nMail on iPhone and iPad has no Share button for a whole message, which is why the words and Print are the ways in. Notes, Safari and other apps share text the same way.",
+    "category" : "2. First Use",
+    "imageName" : "envelope.badge",
+    "isSysImg" : true,
+    "order" : 21,
+    "question" : "How do I get an email into Boat Manager?"
   }
 ]
