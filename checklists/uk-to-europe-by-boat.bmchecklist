@@ -1,0 +1,104 @@
+{
+  "format": 1,
+  "id": "uk-to-europe-by-boat",
+  "version": 1,
+  "title": "Clearing Out: the UK to Europe",
+  "notes": "For a UK boat and crew crossing to the EU. Each country has its own rules: check the RYA's Boating Abroad pages, GOV.UK's \"Sailing a pleasure craft to and from the UK\", and the country you're going to.",
+  "source": "RYA and GOV.UK guidance, checked 5 Dec 2026",
+  "tags": [
+    "clearing out",
+    "clearing in",
+    "customs",
+    "uk",
+    "europe",
+    "schengen",
+    "ees",
+    "brexit"
+  ],
+  "steps": [
+    {
+      "section": "Leaving the UK",
+      "name": "Tell UK Border Force you're leaving",
+      "howTo": "GOV.UK's pleasure craft report (form C1331 or the online service), before you leave UK waters."
+    },
+    {
+      "section": "Leaving the UK",
+      "name": "Passports with time to run",
+      "howTo": "Valid for 3 months after you plan to leave the EU, and issued in the last 10 years."
+    },
+    {
+      "section": "Leaving the UK",
+      "name": "Days left in the 90 in 180",
+      "howTo": "UK nationals may stay 90 days in any 180 across the Schengen countries."
+    },
+    {
+      "section": "Leaving the UK",
+      "name": "Boat papers aboard",
+      "howTo": "Part 1 registration or the Small Ships Register, proof of ownership, and proof VAT was paid."
+    },
+    {
+      "section": "Leaving the UK",
+      "name": "Skipper's certificate",
+      "howTo": "An ICC or the like: many EU countries ask for one."
+    },
+    {
+      "section": "Leaving the UK",
+      "name": "Insurance covers the waters you're going to"
+    },
+    {
+      "section": "Leaving the UK",
+      "name": "Radio licence and ship's licence"
+    },
+    {
+      "section": "Leaving the UK",
+      "name": "Pets: animal health certificate",
+      "allowsNA": true
+    },
+    {
+      "section": "Leaving the UK",
+      "name": "Duty-free and alcohol limits checked"
+    },
+    {
+      "section": "Leaving the UK",
+      "name": "Q flag and courtesy flags ready"
+    },
+    {
+      "section": "Arriving in Europe",
+      "name": "Go to a designated port of entry",
+      "howTo": "Check its customs and immigration hours before you arrive."
+    },
+    {
+      "section": "Arriving in Europe",
+      "name": "Q flag up until cleared"
+    },
+    {
+      "section": "Arriving in Europe",
+      "name": "Skipper reports to customs and immigration",
+      "howTo": "Crew stay aboard. Your passports are recorded in the Entry/Exit System (EES) on entry and exit."
+    },
+    {
+      "section": "Arriving in Europe",
+      "name": "The boat's temporary admission",
+      "howTo": "A UK boat may stay up to 18 months in the EU without paying VAT; know the date it arrived."
+    },
+    {
+      "section": "Arriving in Europe",
+      "name": "Log the clearance",
+      "howTo": "Port, time and anything you were given, in the day's log."
+    },
+    {
+      "section": "While There",
+      "name": "Count the days in Schengen",
+      "howTo": "Leaving and re-entering the Schengen area counts again."
+    },
+    {
+      "section": "While There",
+      "name": "Each country's own rules",
+      "howTo": "Lights, safety gear, local taxes, and where you may anchor."
+    },
+    {
+      "section": "While There",
+      "name": "Check out at a port of entry when you leave the EU"
+    }
+  ]
+}
