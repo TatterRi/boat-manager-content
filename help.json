@@ -1760,7 +1760,7 @@
     "question" : "Where do I find a book for my engine?"
   },
   {
-    "answer" : "On the book's page, tap the Manual. Choose the right PDF from the papers aboard (that equipment's first), From Files…, or No Manual. A copy that was only added for that book is removed when you choose another.\n\nOn one of the book's jobs, Choose Another PDF and Not This Manual do the same for that job.",
+    "answer" : "On the book's page, under Manual, tap Choose the Manual… (or Change the Manual… once it has one). Choose the right PDF from the papers aboard, that equipment's first, From Files…, or No Manual. A copy that was only added for that book is removed when you choose another, and your own papers stay. Each job then shows its page in that manual.",
     "category" : "8. Maintenance",
     "imageName" : "doc.badge.gearshape",
     "isSysImg" : true,
