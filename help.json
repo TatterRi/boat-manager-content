@@ -968,7 +968,7 @@
     "question" : "How do I choose an Item's jobs?"
   },
   {
-    "answer" : "Use What's Aboard. It's a page in onboarding, and the Start From What's Aboard button on an empty Gear list.\n\nSay what kind of boat it is and what's aboard: power or sail, single or twin engines, outboard or none, the fuel, and toggles for a generator, watermaker, air conditioning, LPG, thrusters, stabilizers, trim tabs, hydraulic steering, autopilot, offshore gear and a tender. It starts from what the boat's Specs already say.\n\nBelow is the equipment that will be added, every piece ticked, with how many maintenance jobs come with it. Untick what isn't aboard and tap Save. Each piece gets the library jobs that fit it: a diesel gets no spark plugs, twins get a port and a starboard set, and each engine's jobs count its own engine hours. A tender is added as a boat of its own, with its outboard.\n\nEquipment already on the boat by the same name isn't offered again. The jobs show as Not started yet until you first log them.",
+    "answer" : "Use What's Aboard. It's a page in onboarding, and the Start From What's Aboard button on an empty Gear list.\n\nSay what kind of boat it is and what's aboard: power or sail, single or twin engines, outboard or none, the fuel, and toggles for a generator, watermaker, air conditioning, LPG, thrusters, stabilizers, trim tabs, hydraulic steering, autopilot, offshore gear and a tender. It starts from what the boat's Specs already say.\n\nBelow is the equipment that will be added, every piece ticked, with how many maintenance jobs come with it. Untick what isn't aboard and tap Save. Each piece gets the library jobs that fit it: a diesel gets no spark plugs, twins get a port and a starboard set, and each engine's jobs count its own engine hours. A tender is added as a boat of its own, with its outboard.\n\nEquipment already on the boat by the same name isn't offered again. The jobs show as Not started yet until you first log them.\n\nFor outboards, say how many: one to five. Two or more become Port outboard, the middle ones, and Starboard outboard, each with its own outboard jobs and hours, and the boat's Engines is set to match.",
     "category" : "5.2 Gear & Spares",
     "imageName" : "fanblades",
     "isSysImg" : true,
@@ -1016,7 +1016,7 @@
     "question" : "Can Boat Manager read a receipt?"
   },
   {
-    "answer" : "The Overview, at the top of the Expenses tab, adds up the last 12 months by how the money behaves:\n• Fixed: comes round whatever you do, like insurance, a slip contract, registration.\n• Semi-fixed: has to be spent, but how much depends on use, like fuel and routine maintenance.\n• Discretionary: your choice, like eating out ashore or upgrades.\n• Capital (kept apart): buying or replacing something that lasts, like a new inverter bank. It isn't a running cost, so it's shown separately.\n\nEach expense's category gives its class, and an expense can be set differently. The ⓘ explains the terms. Tap any figure to see the expenses behind it.",
+    "answer" : "The Overview, at the top of the Expenses tab, adds up the last 12 months by how the money behaves:\n• Fixed: comes round whatever you do, like insurance, a slip contract, registration.\n• Semi-fixed: has to be spent, but how much depends on use, like fuel and routine maintenance.\n• Discretionary: your choice, like eating out ashore or upgrades.\n• Capital (kept apart): buying or replacing something that lasts, like a new inverter bank. It isn't a running cost, so it's shown separately.\n\nEach expense's category gives its class, and an expense can be set differently. The ⓘ explains the terms. Tap any figure to see the expenses behind it.\n\nThe Overview also shows a capital fund: what to put by each year for big replacements such as engines, sails and electronics. It's 2% of the insured value in Specs unless you set your own percentage in This Boat › Expenses.",
     "category" : "5.1 Expenses",
     "imageName" : "chart.pie",
     "isSysImg" : true,
@@ -1200,7 +1200,7 @@
     "question" : "What does Find search?"
   },
   {
-    "answer" : "Next shows up to three cards when there's something to do, most urgent first:\n• Weather: gale and storm warnings near the boat.\n• Departure: a float plan or voyage leaving today.\n• Since Your Last Visit: what happened while you were away.\n• Upkeep Due: jobs coming due (off to begin with).\n\nHold a card to change or switch it off, or set them all in Settings › Helm › Suggestions.",
+    "answer" : "Next shows up to three cards when there's something to do, most urgent first:\n• Weather: gale and storm warnings near the boat.\n• Departure: a float plan or voyage leaving today.\n• Since Your Last Visit: what happened while you were away.\n• Upkeep Due: jobs coming due (off to begin with).\n\nHold a card to change or switch it off, or set them all in Settings › Helm › Suggestions.\n\n• Overdue: a float plan that's past its due time with no arrival logged, in red. Tap it to log the arrival, which closes the plan. It has its own switch in Settings › Helm › Suggestions.",
     "category" : "3. Navigation",
     "imageName" : "lightbulb",
     "isSysImg" : true,
@@ -1208,7 +1208,7 @@
     "question" : "What are the cards at the top of the Helm?"
   },
   {
-    "answer" : "Show is for showing someone the boat and where she's been, full screen.\n\nPhotos: the boat's three photos, then the newest log photos, 63 in all at most. Page through with the arrows, or the arrow keys on a Mac.\n\nMap: the logged places joined in date order, for this season, a voyage or all time. The track breaks where she can't have sailed from one place to the next, such as a winter ashore or a delivery, rather than drawing a line over land. A voyage's stops still to come are drawn in grey until she's sailed them.",
+    "answer" : "Show is for showing someone the boat and where she's been, full screen.\n\nPhotos: the boat's three photos, then the newest log photos, 63 in all at most. Page through with the arrows, or the arrow keys on a Mac.\n\nMap: the logged places joined in date order, for this season, a voyage or all time. The track breaks where she can't have sailed from one place to the next, such as a winter ashore or a delivery, rather than drawing a line over land. A voyage's stops still to come are drawn in grey until she's sailed them.\n\nWhere We Are: the boat on a chart at her last logged position, with the port or anchorage and the day. Tap What's Here for what's nearby, or hold anywhere on the chart for what's there, and save it as a waypoint.",
     "category" : "3. Navigation",
     "imageName" : "photo.on.rectangle",
     "isSysImg" : true,
@@ -1328,7 +1328,7 @@
     "question" : "Can Boat Manager read my engine manual's maintenance schedule?"
   },
   {
-    "answer" : "Every interval of a piece of equipment's service, 50 hours, 250 hours, a year, as one list: all the jobs due at that interval. It's on the equipment's page and in Checklists, and shows on the Upkeep Dashboard as one line, led by the job in it that comes due first, which it names. Run it and each job ticked is logged against that equipment. On twin engines it asks at the start which engine you're doing, or both.",
+    "answer" : "Every interval of a piece of equipment's service, 50 hours, 250 hours, a year, as one list: all the jobs due at that interval. It's on the equipment's page and in Checklists, and shows on the Upkeep Dashboard as one line, led by the job in it that comes due first, which it names. Run it and each job ticked is logged against that equipment. On twin engines it asks at the start which engine you're doing, or both.\n\nA book counts two jobs at one interval as a service. A new engine set up from a book that has a first service (such as an outboard's first 20 hours) gets a First Service Checklist too, until that service is logged.",
     "category" : "8. Maintenance",
     "imageName" : "checklist",
     "isSysImg" : true,
@@ -1376,7 +1376,7 @@
     "question" : "Where's my boat's HIN for a marina's paperwork?"
   },
   {
-    "answer" : "Safety Checks › Hurricane Plan (add it from the starter lists if it isn't there). It takes you a step at a time: insurance, where she stays, when the plan starts, where she goes, how she's secured, who does it, and after the storm. Each step has room to write, with suggested wording where most boats say the same. Save it and the PDF in Papers is the plan, ready to send to your underwriter. Next season starts from this year's answers.",
+    "answer" : "Safety Checks › Hurricane Plan (add it from the starter lists if it isn't there). It takes you a step at a time: insurance, where she stays, when the plan starts, where she goes, how she's secured, who does it, and after the storm. Each step has room to write, with suggested wording where most boats say the same. Save it and the PDF in Papers is the plan, ready to send to your underwriter. Next season starts from this year's answers.\n\nYour insurer, policy number and named-storm terms start from Insurance in the boat's Specs, so the first step is mostly filled for you. Anything you've written stays as you wrote it.",
     "category" : "10. Safety",
     "imageName" : "doc.text",
     "isSysImg" : true,
@@ -1750,5 +1750,45 @@
     "isSysImg" : true,
     "order" : 21,
     "question" : "How do I get an email into Boat Manager?"
+  },
+  {
+    "answer" : "Find a Book, on the Library's +, lists the makers' books Boat Manager keeps online: each one an engine's or generator's maintenance schedule, set up from its manual. Books that fit this boat's equipment come first, and you can search the rest.\n\nTap one to add it: it opens the usual import, where you choose the equipment it's for. Add Jobs on a piece of equipment offers the books that fit it, too. When a book is corrected online, its row in the Library offers Update the Book.\n\nNew books arrive without an app update.",
+    "category" : "8. Maintenance",
+    "imageName" : "books.vertical",
+    "isSysImg" : true,
+    "order" : 23,
+    "question" : "Where do I find a book for my engine?"
+  },
+  {
+    "answer" : "On the book's page, tap the Manual. Choose the right PDF from the papers aboard (that equipment's first), From Files…, or No Manual. A copy that was only added for that book is removed when you choose another.\n\nOn one of the book's jobs, Choose Another PDF and Not This Manual do the same for that job.",
+    "category" : "8. Maintenance",
+    "imageName" : "doc.badge.gearshape",
+    "isSysImg" : true,
+    "order" : 24,
+    "question" : "A book has the wrong manual. How do I change it?"
+  },
+  {
+    "answer" : "Find a Checklist, on the Checklists +, lists checklists Boat Manager keeps online, such as clearing in to Canada, the USA, the Bahamas, and from the UK to Europe. Search by title, source or tag, and tap one to add it to your checklists. When a newer version is online, its row says so.\n\nTo give a checklist of your own to another owner, choose Share as a File in its menu. They open the .bmchecklist file and add it.",
+    "category" : "8. Maintenance",
+    "imageName" : "checklist",
+    "isSysImg" : true,
+    "order" : 25,
+    "question" : "Where can I find more checklists?"
+  },
+  {
+    "answer" : "In the boat's Specs, set Engines to Three, Four or Five Engines. The outer two use the log's port and starboard hours, as twins do; each engine between them gets its own hour meter (Centre, or Port inner and Starboard inner). They show in the log, on the Helm's engine hours and in Update Engine Hours. Going back to fewer engines keeps their meters and readings.",
+    "category" : "5. Boats",
+    "imageName" : "engine.combustion",
+    "isSysImg" : true,
+    "order" : 13,
+    "question" : "My boat has three, four or five engines."
+  },
+  {
+    "answer" : "On an engine's page, Attachments offers Get the Owner's Manual from Yamaha, Mercury, Suzuki, Honda or Tohatsu when no manual is attached. It opens that maker's own manuals page. Save the PDF to Papers, and Read My Manual can read its maintenance table.",
+    "category" : "8. Maintenance",
+    "imageName" : "doc.text",
+    "isSysImg" : true,
+    "order" : 26,
+    "question" : "Where is my outboard's owner's manual?"
   }
 ]
