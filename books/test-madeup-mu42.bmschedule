@@ -1,0 +1,39 @@
+{
+  "equipType" : "Engines",
+  "format" : 1,
+  "id" : "test-madeup-mu42",
+  "jobs" : [
+    {
+      "intervalHours" : 200,
+      "intervalMonths" : 12,
+      "firstHours" : 50,
+      "jobFlag" : "oilChange",
+      "key" : "oil-and-filter",
+      "parts" : [ { "partNumber" : "MU-1234", "quantity" : 1, "role" : "Oil filter" } ],
+      "sameAs" : "C5FB1FDD-23B9-4958-8B44-9955F4D6A33B",
+      "sourcePage" : "p. 12",
+      "title" : "Change the engine oil and filter"
+    },
+    {
+      "intervalHours" : 400,
+      "intervalMonths" : 24,
+      "key" : "raw-water-impeller",
+      "then" : "Impeller replaced",
+      "thenKind" : "replaced",
+      "title" : "Check the raw-water impeller"
+    },
+    {
+      "intervalHours" : 100,
+      "intervalMonths" : 6,
+      "key" : "belt",
+      "title" : "Check the drive belt tension"
+    }
+  ],
+  "make" : "Made-Up Marine",
+  "makeAliases" : [ "MUM" ],
+  "models" : [ "MU 4.2" ],
+  "source" : "A made-up test book: not a real engine",
+  "sourceNote" : "TEST BOOK for the shelf's first build. Remove before content goes live.",
+  "title" : "TEST Made-Up Marine MU 4.2",
+  "version" : 1
+}

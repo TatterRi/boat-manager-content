@@ -1,0 +1,24 @@
+{
+  "books" : [
+    {
+      "added" : "2026-12-05",
+      "bytes" : 1129,
+      "equipType" : "Engines",
+      "file" : "test-madeup-mu42.bmschedule",
+      "format" : 1,
+      "id" : "test-madeup-mu42",
+      "jobs" : 3,
+      "make" : "Made-Up Marine",
+      "makeAliases" : [
+        "MUM"
+      ],
+      "models" : [
+        "MU 4.2"
+      ],
+      "source" : "A made-up test book: not a real engine",
+      "title" : "TEST Made-Up Marine MU 4.2",
+      "version" : 1
+    }
+  ],
+  "format" : 1
+}
