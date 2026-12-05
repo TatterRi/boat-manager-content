@@ -17,6 +17,3 @@ app reads `index.json` from `main`, so **a book merged to main is published**.
 - Our words, the source named, no maker's figures or pictures, and only books
   someone has set up on a real machine (see claude/content-shelf-spec.md in
   the app repo).
-
-`test-madeup-mu42.bmschedule` is a made-up TEST book for the first build.
-**Remove it (and rebuild the index) before this folder reaches main.**

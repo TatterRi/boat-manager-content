@@ -1,0 +1,215 @@
+{
+  "equipType" : "Engines",
+  "format" : 1,
+  "id" : "read-b0f47021",
+  "jobs" : [
+    {
+      "intervalHours" : 100,
+      "intervalMonths" : 12,
+      "key" : "inspect-spark-plug",
+      "pdfPage" : 56,
+      "sameAs" : "8D969CC1-B357-4768-A2DF-F564D03CF88E",
+      "title" : "Inspect spark plug"
+    },
+    {
+      "firstHours" : 20,
+      "firstMonths" : 1,
+      "intervalHours" : 100,
+      "intervalMonths" : 12,
+      "key" : "inspect-breather-and-fuel-line",
+      "pdfPage" : 56,
+      "title" : "Inspect breather and fuel line"
+    },
+    {
+      "firstHours" : 20,
+      "firstMonths" : 1,
+      "intervalHours" : 100,
+      "intervalMonths" : 12,
+      "key" : "change-engine-oil",
+      "pdfPage" : 56,
+      "title" : "Change engine oil"
+    },
+    {
+      "firstHours" : 20,
+      "firstMonths" : 1,
+      "intervalHours" : 100,
+      "intervalMonths" : 12,
+      "key" : "change-gear-oil",
+      "pdfPage" : 56,
+      "title" : "Change gear oil"
+    },
+    {
+      "firstHours" : 20,
+      "firstMonths" : 1,
+      "intervalHours" : 100,
+      "intervalMonths" : 12,
+      "key" : "inspect-lubrication",
+      "pdfPage" : 56,
+      "title" : "Inspect lubrication"
+    },
+    {
+      "firstHours" : 20,
+      "firstMonths" : 1,
+      "intervalHours" : 100,
+      "intervalMonths" : 12,
+      "key" : "inspect-external-anodes",
+      "pdfPage" : 56,
+      "sameAs" : "9003E19E-B6D3-4EC6-AA5B-13E22FF1E694",
+      "title" : "Inspect external anodes"
+    },
+    {
+      "intervalHours" : 100,
+      "intervalMonths" : 12,
+      "key" : "inspect-internal-anodes",
+      "pdfPage" : 56,
+      "performedBy" : "yard",
+      "title" : "Inspect internal anodes"
+    },
+    {
+      "firstHours" : 20,
+      "firstMonths" : 1,
+      "intervalHours" : 100,
+      "intervalMonths" : 12,
+      "key" : "inspect-bonding-wires",
+      "pdfPage" : 56,
+      "title" : "Inspect bonding wires"
+    },
+    {
+      "firstHours" : 20,
+      "firstMonths" : 1,
+      "intervalHours" : 100,
+      "intervalMonths" : 12,
+      "key" : "inspect-battery",
+      "pdfPage" : 56,
+      "title" : "Inspect battery"
+    },
+    {
+      "firstHours" : 20,
+      "firstMonths" : 1,
+      "intervalHours" : 100,
+      "intervalMonths" : 12,
+      "key" : "inspect-low-pressure-fuel-filter",
+      "pdfPage" : 56,
+      "sameAs" : "55068713-4F6E-4B3E-838D-0798346C1D86",
+      "title" : "Inspect low pressure fuel filter"
+    },
+    {
+      "intervalHours" : 400,
+      "intervalMonths" : 24,
+      "key" : "replace-low-pressure-fuel-filter",
+      "pdfPage" : 56,
+      "title" : "Replace low pressure fuel filter"
+    },
+    {
+      "intervalHours" : 1000,
+      "key" : "replace-low-pressure-fuel-pump-filter",
+      "pdfPage" : 56,
+      "performedBy" : "yard",
+      "title" : "Replace low pressure fuel pump filter"
+    },
+    {
+      "firstHours" : 20,
+      "firstMonths" : 1,
+      "intervalHours" : 200,
+      "intervalMonths" : 12,
+      "key" : "change-engine-oil-filter",
+      "pdfPage" : 56,
+      "performedBy" : "yard",
+      "sameAs" : "860ED667-EEDD-4D05-A94C-8827FAE7358A",
+      "title" : "Change engine oil filter"
+    },
+    {
+      "intervalHours" : 1000,
+      "key" : "replace-high-pressure-fuel-filter",
+      "pdfPage" : 56,
+      "performedBy" : "yard",
+      "title" : "Replace high pressure fuel filter"
+    },
+    {
+      "firstHours" : 20,
+      "firstMonths" : 1,
+      "intervalHours" : 200,
+      "intervalMonths" : 12,
+      "key" : "inspect-idle-speed",
+      "pdfPage" : 56,
+      "performedBy" : "yard",
+      "title" : "Inspect idle speed"
+    },
+    {
+      "intervalHours" : 300,
+      "intervalMonths" : 36,
+      "key" : "inspect-tappet-clearance",
+      "pdfPage" : 56,
+      "performedBy" : "yard",
+      "title" : "Inspect tappet clearance"
+    },
+    {
+      "intervalHours" : 200,
+      "intervalMonths" : 12,
+      "key" : "inspect-water-pump",
+      "pdfPage" : 57,
+      "performedBy" : "yard",
+      "title" : "Inspect water pump"
+    },
+    {
+      "intervalHours" : 200,
+      "intervalMonths" : 12,
+      "key" : "inspect-water-pump-impeller",
+      "pdfPage" : 57,
+      "performedBy" : "yard",
+      "title" : "Inspect water pump impeller"
+    },
+    {
+      "intervalHours" : 300,
+      "intervalMonths" : 36,
+      "key" : "replace-water-pump-impeller",
+      "pdfPage" : 57,
+      "performedBy" : "yard",
+      "title" : "Replace water pump impeller"
+    },
+    {
+      "firstHours" : 20,
+      "firstMonths" : 1,
+      "intervalHours" : 100,
+      "intervalMonths" : 12,
+      "key" : "inspect-propeller-nut-and-pin",
+      "pdfPage" : 57,
+      "performedBy" : "yard",
+      "title" : "Inspect propeller nut and pin"
+    },
+    {
+      "firstHours" : 20,
+      "firstMonths" : 1,
+      "intervalHours" : 100,
+      "intervalMonths" : 12,
+      "key" : "tighten-bolts-and-nuts",
+      "pdfPage" : 57,
+      "performedBy" : "yard",
+      "title" : "Tighten bolts and nuts"
+    },
+    {
+      "intervalHours" : 100,
+      "intervalMonths" : 12,
+      "key" : "inspect-thermostat",
+      "pdfPage" : 57,
+      "performedBy" : "yard",
+      "title" : "Inspect thermostat"
+    },
+    {
+      "intervalMonths" : 12,
+      "key" : "replace-water-separating-fuel-filter",
+      "notes" : "Every 12 months, or sooner if the filter maker says so.",
+      "pdfPage" : 57,
+      "title" : "Replace water-separating fuel filter element"
+    }
+  ],
+  "make" : "Suzuki",
+  "models" : [
+    "DF250AP",
+    "DF300AP"
+  ],
+  "source" : "Suzuki DF250AP/DF300AP owner's manual",
+  "sourceNote" : "From Suzuki's owner's manual for the DF250AP and DF300AP. Check each job against your own.",
+  "title" : "Suzuki DF250AP / DF300AP",
+  "version" : 1
+}

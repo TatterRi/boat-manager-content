@@ -2,21 +2,20 @@
   "books" : [
     {
       "added" : "2026-12-05",
-      "bytes" : 1129,
+      "bytes" : 5673,
       "equipType" : "Engines",
-      "file" : "test-madeup-mu42.bmschedule",
+      "file" : "read-b0f47021.bmschedule",
       "format" : 1,
-      "id" : "test-madeup-mu42",
-      "jobs" : 3,
-      "make" : "Made-Up Marine",
-      "makeAliases" : [
-        "MUM"
-      ],
+      "id" : "read-b0f47021",
+      "jobs" : 23,
+      "make" : "Suzuki",
+      "makeAliases" : [],
       "models" : [
-        "MU 4.2"
+        "DF250AP",
+        "DF300AP"
       ],
-      "source" : "A made-up test book: not a real engine",
-      "title" : "TEST Made-Up Marine MU 4.2",
+      "source" : "Suzuki DF250AP/DF300AP owner's manual",
+      "title" : "Suzuki DF250AP / DF300AP",
       "version" : 1
     }
   ],
