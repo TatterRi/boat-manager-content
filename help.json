@@ -1814,5 +1814,13 @@
     "isSysImg" : true,
     "order" : 12,
     "question" : "How do I find where something is stowed on the Boat Map?"
+  },
+  {
+    "answer" : "Besides logging a note, you can say:\n• “Add a to-do in Boat Manager”: the to-do goes first on the open boat's list.\n• “Mark a job done in Boat Manager”: Siri finds the job from what you say and asks before logging it, as Start Work's Done does.\n• “Where is a spare in Boat Manager”: spares, tools and equipment, with how many and where they're stowed.\n• “Report a problem in Boat Manager”: a line on today's log and a follow-up to-do linked to the equipment, listed under Linked on its page.\n• “Tell Boat Manager”: say it in one sentence. Boat Manager works out which of these it is and says it back before saving; say no and it's kept as a log note.\n\nThey're in the Shortcuts app too, and can go on the Action button.",
+    "category" : "5.3 Logs",
+    "imageName" : "waveform",
+    "isSysImg" : true,
+    "order" : 111,
+    "question" : "What else can I do with Siri?"
   }
 ]

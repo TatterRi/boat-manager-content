@@ -1,7 +1,10 @@
-The Boat Map: a plan of your boat with a pin for each place things are stowed. Share the words of an email or a note into Boat Manager and say what they are. Find a Book and Find a Checklist bring makers' schedules and clearing-in checklists without an update. Up to five engines, and a chart on Show.
+The Boat Map: a plan of your boat with a pin for each place things are stowed. More for Siri: to-dos, jobs done, where things are, problems. Share the words of an email or a note into Boat Manager and say what they are. Find a Book and Find a Checklist bring makers' schedules and clearing-in checklists without an update. Up to five engines, and a chart on Show.
 
 THE BOAT MAP
 A plan of your boat with a pin for each place things are stowed. Choose a sailboat, catamaran, powerboat, trawler or center console, or use your own picture. Tap a pin to see what's stowed there; in Edit, drag pins, rename places, and colour a pin for the upper or lower deck. It's a button on the main screen, and an item's Stowed row and Find open the map at its place.
+
+MORE FOR SIRI
+Say “Add a to-do in Boat Manager”, “Mark a job done in Boat Manager”, “Where is a spare in Boat Manager”, or “Report a problem in Boat Manager”. Or say “Tell Boat Manager” and say it in one sentence: Boat Manager works out whether it's a to-do, a job done, a question or a problem, and says it back before saving; anything else is kept as a log note.
 
 SHARE AN EMAIL'S WORDS
 Select the part of an email or a note you want, tap Share and choose Boat Manager. Say what it is: a to-do or several, shopping list items, an expense, a paper, a note on a piece of equipment, a new spare, tool or piece of equipment, a voyage stop's note, or a checklist. The words fill the form or a list to check, and nothing is saved until you've checked it.
