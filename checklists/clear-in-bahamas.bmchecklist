@@ -1,0 +1,94 @@
+{
+  "format": 1,
+  "id": "clear-in-bahamas",
+  "version": 1,
+  "title": "Clearing In: the Bahamas",
+  "notes": "For a foreign pleasure boat. Fees and permits changed on 1 April 2026: check Bahamas Customs (bahamascustoms.gov.bs) for this season's before you go.",
+  "source": "Bahamas Customs Department (bahamascustoms.gov.bs), checked 5 Dec 2026",
+  "tags": [
+    "clearing in",
+    "customs",
+    "bahamas",
+    "click2clear",
+    "cruising permit",
+    "caribbean"
+  ],
+  "steps": [
+    {
+      "section": "Before You Go",
+      "name": "Cruising permit started online",
+      "howTo": "Through Click2Clear on the Bahamas Customs website; it can also be done at the port of entry."
+    },
+    {
+      "section": "Before You Go",
+      "name": "Pick a port of entry",
+      "howTo": "Customs and Immigration attend there; check their hours."
+    },
+    {
+      "section": "Before You Go",
+      "name": "Passports for everyone aboard"
+    },
+    {
+      "section": "Before You Go",
+      "name": "Boat papers aboard",
+      "howTo": "Registration or documentation."
+    },
+    {
+      "section": "Before You Go",
+      "name": "Pets: import permit and health certificate",
+      "howTo": "From the Bahamas' Department of Agriculture, before you go.",
+      "allowsNA": true
+    },
+    {
+      "section": "Before You Go",
+      "name": "Firearms and ammunition counted",
+      "howTo": "Declare every one, with the number of rounds.",
+      "allowsNA": true
+    },
+    {
+      "section": "Before You Go",
+      "name": "Fishing permit, if you'll fish",
+      "allowsNA": true
+    },
+    {
+      "section": "Before You Go",
+      "name": "Q flag and Bahamas courtesy flag ready"
+    },
+    {
+      "section": "On Arrival",
+      "name": "Q flag up at the port of entry"
+    },
+    {
+      "section": "On Arrival",
+      "name": "Captain alone goes ashore to clear",
+      "howTo": "Everyone else stays aboard."
+    },
+    {
+      "section": "On Arrival",
+      "name": "Customs and Immigration forms completed"
+    },
+    {
+      "section": "On Arrival",
+      "name": "Cruising permit and any fees paid"
+    },
+    {
+      "section": "On Arrival",
+      "name": "Permit and immigration cards kept aboard",
+      "howTo": "You'll show them when asked and when you leave."
+    },
+    {
+      "section": "After",
+      "name": "Q flag down, courtesy flag up"
+    },
+    {
+      "section": "After",
+      "name": "Log the clearance",
+      "howTo": "Port, time and permit number in the day's log."
+    },
+    {
+      "section": "After",
+      "name": "Note the permit's end date",
+      "howTo": "A reminder before it runs out."
+    }
+  ]
+}
