@@ -28,4 +28,4 @@ WHERE WE ARE ON SHOW
 Show's Where We Are puts the boat on a chart at her last logged position, with What's Here, and you can hold anywhere on the chart to see what's there.
 
 SMALLER THINGS
-The Expenses overview shows a capital fund, 2% of the insured value a year unless you set your own in This Boat. The hurricane plan's insurer, policy and named-storm terms start from Specs. Read My Manual reads charts where each column gives its own interval. Tackle shows the fishing figure in Papers.
+The Expenses overview shows a capital fund, 2% of the insured value a year unless you set your own in This Boat. The hurricane plan's insurer, policy and named-storm terms start from Specs. Read My Manual reads charts where each column gives its own interval. Tackle shows the fishing figure in Papers. Share Where We Are sends family a link to a plain map of the boat alone, once her noforeignland page is set.

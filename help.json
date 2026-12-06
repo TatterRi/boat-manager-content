@@ -1822,5 +1822,13 @@
     "isSysImg" : true,
     "order" : 111,
     "question" : "What else can I do with Siri?"
+  },
+  {
+    "answer" : "Share Where We Are sends a link to a plain map of the boat alone, with no other boats or menus: easier for family than the full noforeignland page, and the link always shows her latest position. It's in This Boat › Noforeignland, and in the Share menus on the boat's screen and on Show, once Her Page (the boat's noforeignland page) is set.",
+    "category" : "5. Boats",
+    "imageName" : "location.circle",
+    "isSysImg" : true,
+    "order" : 14,
+    "question" : "How do I show family where the boat is?"
   }
 ]
