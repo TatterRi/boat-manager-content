@@ -1830,5 +1830,21 @@
     "isSysImg" : true,
     "order" : 14,
     "question" : "How do I show family where the boat is?"
+  },
+  {
+    "answer" : "Boat Manager can move your boat on noforeignland each time you log a passage.\n\n1. On the noforeignland website (not their app), open your boat's page › Settings › Boat tracking › Third party APIs and copy the Boat API Key. Crew see it there once the captain has added them as crew on noforeignland.\n2. In Boat Manager, the captain goes to More › This Boat › Noforeignland; crew who keep the log go to Me › My Settings › Noforeignland. Paste the key and tap Connect.\n3. Turn on Send Passages Automatically to send each passage you log for today. It stays off until you turn it on, and each device has its own switch.\n\nTo add an earlier trip, open it in Voyages, either one found in the log or one you saved, and choose Send to Noforeignland…. Boat Manager makes a GPX track of where the log says she went, one per year, and opens an email to noforeignland. Send it from the address set on their website under Settings › Boat tracking › GPX Imports; they usually add it within minutes and email you back. Only what the log records goes, never a plan's stops, and days already sent are left out.\n\nFor friends and family, Her Page in the same place keeps the link to the boat's noforeignland page: on noforeignland, open the boat's page, tap Share, copy the link and paste it in. Share Her Journey then sends that page, and Share Where We Are sends a plain map of the boat alone. Both are in Show and in Share at the top of the boat's screen.\n\nOnly positions and their times go to noforeignland. Narrative, people and costs stay in Boat Manager. Disconnect removes the key from your devices.",
+    "category" : "5.3 Logs",
+    "imageName" : "point.topleft.down.to.point.bottomright.curvepath",
+    "isSysImg" : true,
+    "order" : 112,
+    "question" : "How do I connect my boat to noforeignland?"
+  },
+  {
+    "answer" : "Check these, in This Boat › Noforeignland (Me › My Settings for crew), where Last Sent shows what went and when:\n\n• Send Passages Automatically is off on this device. Each device has its own switch.\n• Only entries for today send by themselves. Send an earlier day with its voyage: Voyages › the voyage › Send to Noforeignland…, which emails it as a GPX track.\n• The entry needs a position and more than 1 nm run.\n• The device that saved the entry sends it. A device that only receives it through iCloud doesn't.\n• No signal yet. It waits on the device and goes when there's signal; uploads are at least ten minutes apart, so it can take a little while.\n• A move of under 100 m isn't sent.\n• No more than 12 uploads a day go, to keep within noforeignland's fair use. The rest goes the next day, and the screen says when.\n• If the screen says noforeignland no longer accepts the key, copy it again from their website and paste it in.\n• A voyage you emailed only goes once noforeignland has it from the address set in their GPX Imports; their reply email says if it was added or why not.\n• Noforeignland only adds positions newer than the last it has for the boat. If another tracker has already reported a later position, an earlier passage isn't added; the screen says so.",
+    "category" : "5.3 Logs",
+    "imageName" : "paperplane",
+    "isSysImg" : true,
+    "order" : 113,
+    "question" : "Why didn't my passage appear on noforeignland?"
   }
 ]
