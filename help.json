@@ -1790,5 +1790,29 @@
     "isSysImg" : true,
     "order" : 26,
     "question" : "Where is my outboard's owner's manual?"
+  },
+  {
+    "answer" : "The Boat Map is a plan of your boat with a pin for each place things are stowed: lockers, lazarette, bilge, under a berth. Open it from the Boat Map button on the main screen, or from Gear. The first time, choose a plan: a sailboat, catamaran, powerboat, trawler or center console outline, or your own picture of the boat (a plan view works best, bow to the right). You can change it later from ••• › Change the Plan.\n\nTap a pin to see what's stowed there. The places start from the outline's areas and the Stowed places your gear, spares and tools already use. The Places list under the map shows them A to Z; tap Hide the Places List to fold it away. The bow-up button turns the plan.",
+    "category" : "5.2 Gear & Spares",
+    "imageName" : "map",
+    "isSysImg" : true,
+    "order" : 10,
+    "question" : "What is the Boat Map?"
+  },
+  {
+    "answer" : "Tap Edit on the Boat Map. Drag a pin to where that place is; a pin dropped in one of the outline's areas takes that area's name. Tap a pin to choose its deck, Rename it, Take Off the Plan or Hide it. A place with no pin is under Not Placed Yet: tap Place, then drag its pin. ••• › Add a Place adds a new one. Tap ✓ when you're done.\n\nOne plan covers every deck: a pin's colour shows its deck, purple for an upper deck (flybridge, tower, hardtop), blue for the main deck and brown for below. A key appears under the map once a pin is off the main deck.",
+    "category" : "5.2 Gear & Spares",
+    "imageName" : "mappin.and.ellipse",
+    "isSysImg" : true,
+    "order" : 11,
+    "question" : "How do I move, add or rename places on the Boat Map?"
+  },
+  {
+    "answer" : "On any piece of gear, spare, tool or tackle with a Stowed place, tap the map button on its Stowed row. The Boat Map opens with that place's pin enlarged and ringed. Find's results have the same button. Crew on a shared boat see the captain's map.",
+    "category" : "5.2 Gear & Spares",
+    "imageName" : "mappin.circle",
+    "isSysImg" : true,
+    "order" : 12,
+    "question" : "How do I find where something is stowed on the Boat Map?"
   }
 ]
