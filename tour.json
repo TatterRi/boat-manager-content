@@ -24,6 +24,11 @@
       "id" : "expenses",
       "symbol" : "dollarsign.circle",
       "title" : "Expenses"
+    },
+    {
+      "id" : "moments",
+      "symbol" : "clock",
+      "title" : "Moments aboard"
     }
   ],
   "format" : 1,
@@ -115,6 +120,351 @@
       "title" : "Know what she costs to run",
       "verified" : true,
       "where" : "Expenses › Overview"
+    },
+    {
+      "area" : "moments",
+      "flow" : [
+        "Helm",
+        "Weather & Tide",
+        "What’s Due",
+        "Pre-departure",
+        "Start the Float Plan"
+      ],
+      "id" : "before-you-leave",
+      "lead" : "Where are we, what’s the weather doing, and is the boat ready?",
+      "show" : {
+        "place" : "helm"
+      },
+      "since" : "2.1",
+      "text" : "You leave knowing the weather, the tide and the state of the boat, and someone ashore knows when to expect you.",
+      "title" : "You’re Checking the Helm Before You Leave",
+      "verified" : true
+    },
+    {
+      "area" : "moments",
+      "flow" : [
+        "+",
+        "Fuel",
+        "Quantity & Cost",
+        "Save",
+        "In Expenses"
+      ],
+      "id" : "refuelled",
+      "lead" : "The fuel dock, the bill, and away.",
+      "show" : {
+        "place" : "log"
+      },
+      "since" : "2.1",
+      "text" : "The fuel is on today’s log — started for you if the day has none — the Helm’s fuel since refuel counts from it, and the cost is in Expenses under the dock you bought it from, with your name.",
+      "title" : "You’ve Just Refuelled",
+      "verified" : true
+    },
+    {
+      "area" : "moments",
+      "flow" : [
+        "+ › Arrived",
+        "Tell Them",
+        "Write Up the Day",
+        "Save",
+        "Berth Expense"
+      ],
+      "id" : "arrived",
+      "lead" : "Thirty seconds to tell them you’re in, and ten minutes to write up the day.",
+      "show" : {
+        "place" : "floatPlans"
+      },
+      "since" : "2.1",
+      "text" : "Your contact knows you’re safe, and the day’s hours, fuel and costs are on the Helm, in Upkeep and in Expenses.",
+      "title" : "You’ve Arrived",
+      "verified" : true
+    },
+    {
+      "area" : "moments",
+      "flow" : [
+        "+",
+        "Pick the Job",
+        "Who, Parts, Cost",
+        "Save",
+        "Due Date Moves On"
+      ],
+      "id" : "job-done",
+      "lead" : "Write it down while the spanner is still warm.",
+      "show" : {
+        "action" : "addJob",
+        "place" : "upkeep"
+      },
+      "since" : "2.1",
+      "text" : "The job’s next due date moves on, the spares used come off the count, and its cost is an expense linked to the job. The to-do is on the list, and in the \"Boat Manager 2\" list in Apple Reminders.",
+      "title" : "You’ve Just Done Something",
+      "verified" : true
+    },
+    {
+      "area" : "moments",
+      "flow" : [
+        "Running Low",
+        "Shopping List",
+        "Find the Part Number",
+        "Buy It",
+        "File the Receipt"
+      ],
+      "id" : "marine-store",
+      "lead" : "Know what’s aboard before you’re standing in a chandlery guessing.",
+      "show" : {
+        "place" : "todos"
+      },
+      "since" : "2.1",
+      "text" : "You bought the right part once, the receipt is filed, and the spares list matches the lockers.",
+      "title" : "You’re Going to the Marine Store",
+      "verified" : true
+    },
+    {
+      "area" : "moments",
+      "flow" : [
+        "Dashboard",
+        "Run the Service Checklist",
+        "Log Each Job",
+        "Due Dates Move On",
+        "Shopping List"
+      ],
+      "id" : "maintenance-day",
+      "lead" : "The hard part was never doing the work. It was remembering it was due.",
+      "show" : {
+        "place" : "upkeep"
+      },
+      "since" : "2.1",
+      "text" : "The jobs are in the log, their next due dates have moved on, the spares used are off the count, and what you’re short of is on the shopping list.",
+      "title" : "It’s Maintenance Day",
+      "verified" : true
+    },
+    {
+      "area" : "moments",
+      "flow" : [
+        "Season Outlook",
+        "Schedule the Jobs",
+        "Safety Check",
+        "Papers in Date",
+        "Plan the Voyage"
+      ],
+      "id" : "planning",
+      "lead" : "What she’ll need, and where she’s going.",
+      "roles" : [
+        "captain"
+      ],
+      "show" : {
+        "place" : "voyages"
+      },
+      "since" : "2.1",
+      "text" : "The season’s jobs are planned with their reminders, the boat is checked and her papers are in date, and the voyage is a plan everyone aboard can see.",
+      "title" : "You’re Planning the Season, or the Next Voyage",
+      "verified" : true
+    },
+    {
+      "area" : "moments",
+      "flow" : [
+        "Show",
+        "Pick What",
+        "Full Screen"
+      ],
+      "id" : "showing-a-friend",
+      "lead" : "Visitors, a prospective crew, a yard, a planning chat at the cockpit table.",
+      "since" : "2.1",
+      "text" : "The screen shows the photo, map or place and nothing else, until you tap Done.",
+      "title" : "You’re Showing a Friend",
+      "verified" : true
+    },
+    {
+      "area" : "moments",
+      "flow" : [
+        "Recurring Costs",
+        "File the Invoices",
+        "To Review",
+        "Overview",
+        "Report"
+      ],
+      "id" : "bill-day",
+      "lead" : "Every cost is an expense, and what the boat costs falls out of them.",
+      "roles" : [
+        "captain"
+      ],
+      "show" : {
+        "place" : "expenses"
+      },
+      "since" : "2.1",
+      "text" : "The boat’s costs are complete to the day, with a receipt behind each one.",
+      "title" : "It’s Bill Day",
+      "verified" : true
+    },
+    {
+      "area" : "moments",
+      "flow" : [
+        "Lifebuoy",
+        "Help Called",
+        "Log What Happened",
+        "Send to a Technician"
+      ],
+      "id" : "gone-wrong",
+      "lead" : "The engine has stopped, there’s water where there shouldn’t be, or someone’s hurt.",
+      "show" : {
+        "place" : "safety"
+      },
+      "since" : "2.1",
+      "text" : "Help is on its way with your position, and the day’s log says what happened, for you and the insurer.",
+      "title" : "Something’s Gone Wrong",
+      "verified" : true
+    },
+    {
+      "area" : "moments",
+      "flow" : [
+        "Hurricane Plan",
+        "Weather Alerts",
+        "Storm Prep",
+        "Photos",
+        "Log the Aftermath"
+      ],
+      "id" : "storm-coming",
+      "lead" : "Twenty-four hours to get her ready, and a record of what you did.",
+      "show" : {
+        "place" : "checklists"
+      },
+      "since" : "2.1",
+      "text" : "The boat was prepared to a written plan, step by step, and there is a dated log, with photos, of her before and after.",
+      "title" : "A Storm’s Coming",
+      "verified" : true
+    },
+    {
+      "area" : "moments",
+      "flow" : [
+        "Add Crew",
+        "Invite",
+        "Welcome Aboard",
+        "Report Aboard",
+        "Safety Briefing"
+      ],
+      "id" : "crew-coming",
+      "lead" : "Know who was aboard, and give them what they need.",
+      "roles" : [
+        "captain"
+      ],
+      "show" : {
+        "action" : "inviteCrew",
+        "place" : "crew"
+      },
+      "since" : "2.1",
+      "text" : "Everyone aboard is on the day’s log, and each crew member has the boat on their own phone.",
+      "title" : "Crew Are Coming Aboard",
+      "verified" : false
+    },
+    {
+      "area" : "moments",
+      "flow" : [
+        "Leaving the Boat Checklist",
+        "Readings",
+        "To-Dos for Next Time"
+      ],
+      "id" : "leaving-the-boat",
+      "lead" : "Five minutes now saves the first hour of the next visit.",
+      "show" : {
+        "place" : "checklists"
+      },
+      "since" : "2.1",
+      "text" : "The boat is left the same way every time, and the next visit starts from a list rather than a memory.",
+      "title" : "You’re Leaving the Boat",
+      "verified" : false
+    },
+    {
+      "area" : "moments",
+      "flow" : [
+        "Helm",
+        "What Came Due",
+        "Your To-Dos",
+        "Recommission Checklist"
+      ],
+      "id" : "back-aboard",
+      "lead" : "What happened while you were gone, and what she needs before she goes.",
+      "show" : {
+        "place" : "helm"
+      },
+      "since" : "2.1",
+      "text" : "Nothing that fell due while you were away is missed, and she is ready to go.",
+      "title" : "You’re Back Aboard After Time Away",
+      "verified" : false
+    },
+    {
+      "area" : "moments",
+      "flow" : [
+        "Show › Her Numbers",
+        "Find the Paper",
+        "Share It"
+      ],
+      "id" : "marina-office",
+      "lead" : "The insurance certificate, the registration, the hull number, now.",
+      "show" : {
+        "place" : "papers"
+      },
+      "since" : "2.1",
+      "text" : "They have what they need before you’ve left the office.",
+      "title" : "The Marina Office Wants a Document",
+      "verified" : true
+    },
+    {
+      "area" : "moments",
+      "flow" : [
+        "Send to a Technician",
+        "Plan the Job",
+        "Invoice to the Job",
+        "Log It Done"
+      ],
+      "id" : "yard-work",
+      "lead" : "Their invoice on the job, and the job on the boat’s history.",
+      "roles" : [
+        "captain"
+      ],
+      "show" : {
+        "place" : "upkeep"
+      },
+      "since" : "2.1",
+      "text" : "The yard knew what they were coming to, the invoice is on the job, its cost is an expense with the vendor’s name, and the vendor’s page totals what you’ve paid them.",
+      "title" : "The Yard’s Doing the Work",
+      "verified" : false
+    },
+    {
+      "area" : "moments",
+      "flow" : [
+        "Lay-up Checklist",
+        "Analysis",
+        "Where We’ve Been",
+        "Plan the Winter Work"
+      ],
+      "id" : "end-of-season",
+      "lead" : "What she did, what she cost, and putting her to bed.",
+      "show" : {
+        "place" : "analysis"
+      },
+      "since" : "2.1",
+      "text" : "She’s laid up the same way every year, and you know what the season was — in miles, days and money.",
+      "title" : "It’s the End of the Season",
+      "verified" : true
+    },
+    {
+      "area" : "moments",
+      "flow" : [
+        "Gear PDFs",
+        "Reports",
+        "Papers",
+        "Hand Over"
+      ],
+      "id" : "selling-or-survey",
+      "lead" : "Her records go with her.",
+      "roles" : [
+        "captain"
+      ],
+      "show" : {
+        "place" : "gear"
+      },
+      "since" : "2.1",
+      "text" : "The buyer or surveyor has her service history, and you have kept your own copy.",
+      "title" : "You’re Selling the Boat, or She’s Being Surveyed",
+      "verified" : false
     }
   ]
 }
