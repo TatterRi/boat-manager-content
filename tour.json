@@ -1,0 +1,120 @@
+{
+  "areas" : [
+    {
+      "id" : "start",
+      "symbol" : "helm",
+      "title" : "Start here"
+    },
+    {
+      "id" : "log",
+      "symbol" : "book.closed",
+      "title" : "The Log"
+    },
+    {
+      "id" : "voyages",
+      "symbol" : "map",
+      "title" : "Voyages"
+    },
+    {
+      "id" : "upkeep",
+      "symbol" : "wrench.and.screwdriver",
+      "title" : "Upkeep"
+    },
+    {
+      "id" : "expenses",
+      "symbol" : "dollarsign.circle",
+      "title" : "Expenses"
+    }
+  ],
+  "format" : 1,
+  "items" : [
+    {
+      "area" : "start",
+      "id" : "helm",
+      "picture" : "helm.jpg",
+      "show" : {
+        "place" : "helm"
+      },
+      "since" : "2.0",
+      "text" : "The Helm gathers what matters today: where she is, the forecast and tides, engine hours, fuel, and the jobs coming due.",
+      "title" : "Your boat at a glance",
+      "verified" : true,
+      "where" : "The Helm button on the bar"
+    },
+    {
+      "area" : "log",
+      "done" : "logs",
+      "id" : "log-add",
+      "picture" : "log-add.jpg",
+      "show" : {
+        "action" : "addLog",
+        "place" : "log"
+      },
+      "since" : "2.0",
+      "text" : "Add a log entry and the position, port, weather and engine hours fill in by themselves. Type a line about the day, or leave it at that.",
+      "tip" : "Back aboard? A log entry takes a few seconds: the position and weather fill in by themselves.",
+      "title" : "Log the day in seconds",
+      "verified" : true,
+      "where" : "+ › Log Entry"
+    },
+    {
+      "after" : {
+        "logs" : 5
+      },
+      "area" : "voyages",
+      "id" : "where-been",
+      "picture" : "where-been.jpg",
+      "show" : {
+        "place" : "voyages"
+      },
+      "since" : "2.0",
+      "text" : "Every log entry with a position goes on one map: this season, one voyage, or all time.",
+      "tip" : "Your log is long enough to draw. See everywhere she has been on one map.",
+      "title" : "See everywhere you’ve been",
+      "verified" : true,
+      "where" : "Show › Where we’ve been"
+    },
+    {
+      "after" : {
+        "equipment" : 1
+      },
+      "area" : "upkeep",
+      "done" : "jobs",
+      "id" : "upkeep-hours",
+      "picture" : "upkeep-hours.jpg",
+      "roles" : [
+        "captain"
+      ],
+      "show" : {
+        "place" : "upkeep"
+      },
+      "since" : "2.1.4",
+      "text" : "Give a job an interval in hours, months or both, and it comes due by itself as the engine hours in your log add up. A job can carry the page of the manual it came from.",
+      "tip" : "Jobs can come due by engine hours, counted from your log. Set up the first one.",
+      "title" : "Upkeep due by engine hours",
+      "verified" : true,
+      "where" : "Upkeep"
+    },
+    {
+      "after" : {
+        "expenses" : 5
+      },
+      "area" : "expenses",
+      "done" : "expenses",
+      "id" : "running-costs",
+      "picture" : "running-costs.jpg",
+      "roles" : [
+        "captain"
+      ],
+      "show" : {
+        "place" : "expenses"
+      },
+      "since" : "2.0",
+      "text" : "The Expenses Overview totals the last twelve months: running costs by the month, by the engine hour and by the night aboard, with capital spending kept apart.",
+      "tip" : "You have a few expenses in now. The Overview shows what she costs by the month and by the engine hour.",
+      "title" : "Know what she costs to run",
+      "verified" : true,
+      "where" : "Expenses › Overview"
+    }
+  ]
+}
