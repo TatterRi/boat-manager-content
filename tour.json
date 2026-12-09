@@ -132,6 +132,7 @@
       ],
       "id" : "before-you-leave",
       "lead" : "Where are we, what’s the weather doing, and is the boat ready?",
+      "picture" : "before-you-leave.jpg",
       "show" : {
         "place" : "helm"
       },
@@ -151,6 +152,7 @@
       ],
       "id" : "refuelled",
       "lead" : "The fuel dock, the bill, and away.",
+      "picture" : "refuelled.jpg",
       "show" : {
         "place" : "log"
       },
@@ -170,6 +172,7 @@
       ],
       "id" : "arrived",
       "lead" : "Thirty seconds to tell them you’re in, and ten minutes to write up the day.",
+      "picture" : "arrived.jpg",
       "show" : {
         "place" : "floatPlans"
       },
@@ -189,6 +192,7 @@
       ],
       "id" : "job-done",
       "lead" : "Write it down while the spanner is still warm.",
+      "picture" : "job-done.jpg",
       "show" : {
         "action" : "addJob",
         "place" : "upkeep"
@@ -209,6 +213,7 @@
       ],
       "id" : "marine-store",
       "lead" : "Know what’s aboard before you’re standing in a chandlery guessing.",
+      "picture" : "marine-store.jpg",
       "show" : {
         "place" : "todos"
       },
@@ -228,6 +233,7 @@
       ],
       "id" : "maintenance-day",
       "lead" : "The hard part was never doing the work. It was remembering it was due.",
+      "picture" : "maintenance-day.jpg",
       "show" : {
         "place" : "upkeep"
       },
@@ -247,6 +253,7 @@
       ],
       "id" : "planning",
       "lead" : "What she’ll need, and where she’s going.",
+      "picture" : "planning.jpg",
       "roles" : [
         "captain"
       ],
@@ -267,6 +274,7 @@
       ],
       "id" : "showing-a-friend",
       "lead" : "Visitors, a prospective crew, a yard, a planning chat at the cockpit table.",
+      "picture" : "showing-a-friend.jpg",
       "since" : "2.1",
       "text" : "The screen shows the photo, map or place and nothing else, until you tap Done.",
       "title" : "You’re Showing a Friend",
@@ -283,6 +291,7 @@
       ],
       "id" : "bill-day",
       "lead" : "Every cost is an expense, and what the boat costs falls out of them.",
+      "picture" : "bill-day.jpg",
       "roles" : [
         "captain"
       ],
@@ -323,6 +332,7 @@
       ],
       "id" : "storm-coming",
       "lead" : "Twenty-four hours to get her ready, and a record of what you did.",
+      "picture" : "storm-coming.jpg",
       "show" : {
         "place" : "checklists"
       },
@@ -437,6 +447,7 @@
       ],
       "id" : "end-of-season",
       "lead" : "What she did, what she cost, and putting her to bed.",
+      "picture" : "end-of-season.jpg",
       "show" : {
         "place" : "analysis"
       },
