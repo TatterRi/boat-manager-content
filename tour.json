@@ -139,7 +139,8 @@
       "since" : "2.1",
       "text" : "You leave knowing the weather, the tide and the state of the boat, and someone ashore knows when to expect you.",
       "title" : "You’re Checking the Helm Before You Leave",
-      "verified" : true
+      "verified" : true,
+      "video" : "before-you-leave.mp4"
     },
     {
       "area" : "moments",
@@ -159,7 +160,8 @@
       "since" : "2.1",
       "text" : "The fuel is on today’s log — started for you if the day has none — the Helm’s fuel since refuel counts from it, and the cost is in Expenses under the dock you bought it from, with your name.",
       "title" : "You’ve Just Refuelled",
-      "verified" : true
+      "verified" : true,
+      "video" : "refuelled.mp4"
     },
     {
       "area" : "moments",
@@ -200,7 +202,8 @@
       "since" : "2.1",
       "text" : "The job’s next due date moves on, the spares used come off the count, and its cost is an expense linked to the job. The to-do is on the list, and in the \"Boat Manager 2\" list in Apple Reminders.",
       "title" : "You’ve Just Done Something",
-      "verified" : true
+      "verified" : true,
+      "video" : "job-done.mp4"
     },
     {
       "area" : "moments",
@@ -220,7 +223,8 @@
       "since" : "2.1",
       "text" : "You bought the right part once, the receipt is filed, and the spares list matches the lockers.",
       "title" : "You’re Going to the Marine Store",
-      "verified" : true
+      "verified" : true,
+      "video" : "marine-store.mp4"
     },
     {
       "area" : "moments",
@@ -240,7 +244,8 @@
       "since" : "2.1",
       "text" : "The jobs are in the log, their next due dates have moved on, the spares used are off the count, and what you’re short of is on the shopping list.",
       "title" : "It’s Maintenance Day",
-      "verified" : true
+      "verified" : true,
+      "video" : "maintenance-day.mp4"
     },
     {
       "area" : "moments",
