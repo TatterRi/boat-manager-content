@@ -1192,7 +1192,7 @@
     "question" : "Can I arrange the screens?"
   },
   {
-    "answer" : "Find, in the bar, searches the whole boat at once: the log, gear, spares, papers, jobs, people and places. Your words can come in any order: oil change finds Change Engine Oil. Jobs include each piece of equipment's own, which open on their page. Narrow it with the choices at the top, and tap a result to open it.\n\nThe Boat group finds the boat's own numbers and particulars by the words you'd use for them, such as coast guard number, documentation, MMSI or bridge clearance. Tap one to copy it.\n\nIt also answers what you're asked on the radio or the phone:\n• tow, BoatUS or Sea Tow: the towing dispatch numbers, with your membership number and a button to call.\n• EPIRB, PLB or beacon: the beacon IDs recorded for float plans, yours and the boat's.\n• engine, hours or generator: what the engines are and their hours.\n• serial, with the equipment's name (port engine serial): its serial number. A tap copies it.\n• cruising, speed or burn: the cruising speed, rpm and fuel burn from Specs.\n• membership, Safe Harbor or Great Loop: your memberships from Me › Memberships.\n• emergency: your emergency contact.\n\nCancel, beside the field while you type, clears the words and puts the keyboard away.",
+    "answer" : "Find, in the bar, searches the whole boat at once: the log, gear, spares, papers (what they say, too), jobs, people and places. Your words can come in any order: oil change finds Change Engine Oil. Jobs include each piece of equipment's own, which open on their page. Narrow it with the choices at the top, and tap a result to open it.\n\nThe Boat group finds the boat's own numbers and particulars by the words you'd use for them, such as coast guard number, documentation, MMSI or bridge clearance. Tap one to copy it.\n\nIt also answers what you're asked on the radio or the phone:\n• tow, BoatUS or Sea Tow: the towing dispatch numbers, with your membership number and a button to call.\n• EPIRB, PLB or beacon: the beacon IDs recorded for float plans, yours and the boat's.\n• engine, hours or generator: what the engines are and their hours.\n• serial, with the equipment's name (port engine serial): its serial number. A tap copies it.\n• cruising, speed or burn: the cruising speed, rpm and fuel burn from Specs.\n• membership, Safe Harbor or Great Loop: your memberships from Me › Memberships.\n• emergency: your emergency contact.\n\nCancel, beside the field while you type, clears the words and puts the keyboard away.",
     "category" : "3. Navigation",
     "imageName" : "magnifyingglass",
     "isSysImg" : true,
@@ -1312,7 +1312,7 @@
     "question" : "How do I set up maintenance for a piece of equipment?"
   },
   {
-    "answer" : "The Library keeps jobs in books. The Starter Book comes with the app, for any boat. A manual's book holds the jobs from one engine's or generator's manual, with page references. My Book holds the jobs you add yourself, with your own name, interval and icon.\n\nWhen you set up a piece of equipment you take its jobs from a book. Share as a File on a book's page sends it to another owner, who adds it with Import a File.",
+    "answer" : "The Library keeps jobs in books. The Starter Book comes with the app, for any boat. A manual's book holds the jobs from one engine's or generator's manual, with page references. My Book holds the jobs you add yourself, with your own name, interval and icon.\n\nWhen you set up a piece of equipment you take its jobs from a book. Share as a File on a book's page sends it to another owner, who adds it with Import a File. Any book's job can be edited: tap Edit on the job.",
     "category" : "8. Maintenance",
     "imageName" : "books.vertical",
     "isSysImg" : true,
@@ -1712,7 +1712,7 @@
     "question" : "I added oil to both engines. How do I log it?"
   },
   {
-    "answer" : "Start Work takes you through upkeep jobs one at a time, on a dark screen made for the engine room. It's on the new screens.\n\nTo begin: tap Start Work on the Upkeep Dashboard and choose where you're working, or open a piece of equipment in Gear and tap Start Work Here. Upkeep's + has it too.\n\nBefore you go down, one page gets you ready:\n• Tick the jobs you mean to do. Those overdue or due soon are listed.\n• Take With You lists the parts and tools those jobs need. Tick each as it goes in the bag. Add What's Short to the Shopping List adds any part you don't have enough of.\n• Read the Hours: check the engine hours at the helm on the way past. Each job you mark done is logged at these hours.\n• Before You Start lists each job's own reminders, such as battery switch off or seacock closed.\n\nThen tap Start. Each job has its own screen with its parts, tools, steps and, where a manual is attached, a Manual button that opens at the page. Along the bottom are the Torch, Stop or skip, and Done. Done logs the job, as Log It Now would, and moves to the next. The bars at the top show how far you are; tap them for the whole list. The type button at the top makes the type larger, for when the phone is propped up out of reach.\n\nWhile you work:\n• Note keeps a note on the job when it's marked done.\n• Found Something makes a to-do on that equipment, for the chafed hose or weeping clamp you spot.\n• Had to Go Back For records the tool you had to climb out for, and puts it on that job's list for next time.\n\nAfter the last job, Before You Leave lists what to check on the way out, what was done and what was skipped.",
+    "answer" : "Start Work takes you through upkeep jobs one at a time, on a dark screen made for the engine room. It's on the new screens.\n\nTo begin: tap Start Work in Upkeep › Do the Work and choose where you're working, or open a piece of equipment in Gear and tap Start Work Here. Upkeep's + has it too.\n\nBefore you go down, one page gets you ready:\n• Tick the jobs you mean to do. Those overdue or due soon are listed.\n• Take With You lists the parts and tools those jobs need. Tick each as it goes in the bag. Add What's Short to the Shopping List adds any part you don't have enough of.\n• Read the Hours: check the engine hours at the helm on the way past. Each job you mark done is logged at these hours.\n• Before You Start lists each job's own reminders, such as battery switch off or seacock closed.\n\nThen tap Start. Each job has its own screen with its parts, tools, steps and, where a manual is attached, a Manual button that opens at the page. Along the bottom are the Torch, Stop or skip, and Done. Done logs the job, as Log It Now would, and moves to the next. The bars at the top show how far you are; tap them for the whole list. The type button at the top makes the type larger, for when the phone is propped up out of reach.\n\nWhile you work:\n• Note keeps a note on the job when it's marked done.\n• Found Something makes a to-do on that equipment, for the chafed hose or weeping clamp you spot.\n• Had to Go Back For records the tool you had to climb out for, and puts it on that job's list for next time.\n\nAfter the last job, Before You Leave lists what to check on the way out, what was done and what was skipped.",
     "category" : "5.4 Upkeep",
     "imageName" : "wrench.and.screwdriver",
     "isSysImg" : true,
@@ -1846,5 +1846,133 @@
     "isSysImg" : true,
     "order" : 113,
     "question" : "Why didn't my passage appear on noforeignland?"
+  },
+  {
+    "answer" : "Drawings & Schematics keeps every drawing of the boat: a layout for each deck, the engine room, a wiring diagram, a plumbing or fuel schematic. It's on the main screen, or in its ••• menu if you've arranged it off.\n\nTo add one, tap + :\n• A Picture or File: a photo, a scan or a PDF.\n• From Papers: pages from a paper of type Drawings in Papers. The page is copied; the paper stays as it is.\n• From a Manual: Read My Drawings finds a manual's drawing pages and files them as drawings for you to check.\n\nOpen a drawing to zoom in, keep Notes on it (a wire moved, a breaker relabelled), or Open the Original at its page. ••• on the drawing's row sets its Name and Kind. ••• at the top goes to the Maintenance Map, the Boat Map, the Safety Plan and Troubleshooting.\n\nThe Boat Map is for stowage: where things are kept. The Maintenance Map is for equipment and its jobs.",
+    "category" : "5.2 Gear & Spares",
+    "imageName" : "square.3.layers.3d",
+    "isSysImg" : true,
+    "order" : 13,
+    "question" : "What is Drawings & Schematics?"
+  },
+  {
+    "answer" : "The Maintenance Map pins each piece of equipment with jobs where it really is: the seacock in the corner of the engine room, not just the engine room. Open it from Drawings & Schematics › ••• › Maintenance Map, or from How It Works in Upkeep.\n\nA pin is red when one of its jobs is overdue and orange when one is due soon. Tap a pin to see its jobs and Start Work there. Choose a drawing at the top, and narrow the pins to one system or to Show Only Due.\n\nTo place a piece, tap Edit, find it under Not on the Plan Yet and tap Place, then drag its pin to where it is. Pinch to zoom in to place it exactly. On a schematic, a pin is where the part sits in the circuit, not where it is aboard.\n\n••• › Print This Drawing… prints the drawing with its key, to put up in the engine room.",
+    "category" : "8. Maintenance",
+    "imageName" : "map",
+    "isSysImg" : true,
+    "order" : 27,
+    "question" : "What is the Maintenance Map?"
+  },
+  {
+    "answer" : "On the Maintenance Map, set Pin Labels to Numbers, with a Key. Each pin shows a number and the Key under the map says what each one is. Names shows a short name instead (tap a pin in Edit to give it one, or your own code to match a drawing aboard), and None shows plain pins.\n\nWhere pins crowd together, tap Edit and Move Crowded Numbers Out: the numbers move to a column beside them, each with a thin line back to its pin, as a parts manual does. You can drag any number where you want it, or tap it for Number Back on the Pin.\n\nTo put the key in your own order, tap Edit and drag the rows. Back to System Order undoes it. Each drawing keeps its own numbers, lines and order, and the printed drawing has them too.",
+    "category" : "8. Maintenance",
+    "imageName" : "number.circle",
+    "isSysImg" : true,
+    "order" : 28,
+    "question" : "How do I number the pins with a key?"
+  },
+  {
+    "answer" : "Upkeep has four parts, along its top:\n• Dashboard: what's due, overdue and coming up, at a glance.\n• Planned: the jobs ahead, grouped by who has them: Mine, With a Vendor and The Haul-Out.\n• Do the Work: Start Work, Do a Planned or Overdue Job, Run a Checklist, Something's Wrong… and How It Works.\n• History: The Record, then every job logged, with a heading for each month.",
+    "category" : "5.4 Upkeep",
+    "imageName" : "square.grid.2x2",
+    "isSysImg" : true,
+    "order" : 16,
+    "question" : "What are Upkeep's four parts?"
+  },
+  {
+    "answer" : "In Upkeep › Do the Work, tap Something's Wrong…. Say what it does, in your own words (any sound or smell, and when), and choose the equipment if you know it. The fault stays under Open Faults until it's dealt with.\n\nOpen the fault to see the equipment's troubleshooting guides and manual pages, and what went wrong on it before and what fixed it. Then:\n• Record the Fix logs it as maintenance: what caused it, what you did, who did it and the cost. The fault closes with it.\n• Send to a Technician… sends it, with the equipment's details and history.\n• It Wasn't a Fault closes it with nothing logged.",
+    "category" : "5.4 Upkeep",
+    "imageName" : "exclamationmark.bubble",
+    "isSysImg" : true,
+    "order" : 17,
+    "question" : "How do I report a fault and record the fix?"
+  },
+  {
+    "answer" : "How It Works, in Upkeep › Do the Work, takes a system at a time: fuel, raw water, electrical and so on. For each it shows its drawings, its gear (each with Show on the Map), Where to Shut It Off, its manuals, its troubleshooting guides, its open faults, and the spares aboard for it and where they're stowed.\n\nA piece's system is on its page; one not set is guessed from its type and name.",
+    "category" : "5.4 Upkeep",
+    "imageName" : "point.3.connected.trianglepath.dotted",
+    "isSysImg" : true,
+    "order" : 18,
+    "question" : "What is How It Works?"
+  },
+  {
+    "answer" : "Open the planned job and turn on Someone Else Does It. Choose who does it, where it's got to and the estimate. Planned then lists it under With a Vendor, apart from your own jobs; jobs for the yard are under The Haul-Out.\n\nSend to a Technician… on the job asks for it, with the equipment's details and history. A job in a book can be marked as one usually done by a mechanic, and shows For a mechanic.",
+    "category" : "5.4 Upkeep",
+    "imageName" : "person.badge.key",
+    "isSysImg" : true,
+    "order" : 19,
+    "question" : "How do I plan a job the yard or a mechanic does?"
+  },
+  {
+    "answer" : "The Record opens History, in Upkeep. It shows what upkeep has cost and what has been done: how many jobs are kept up, the costliest equipment, and equipment with more than one fault in two years. Each figure taps through to its jobs. Choose Everything, the last year, 3 years or 5 years.\n\nMake the Maintenance Record makes a PDF of every job logged, by equipment, with its make, model and serial: for a surveyor, an insurer or a buyer. The captain can choose Show Costs.",
+    "category" : "5.4 Upkeep",
+    "imageName" : "chart.bar.doc.horizontal",
+    "isSysImg" : true,
+    "order" : 20,
+    "question" : "What is The Record?"
+  },
+  {
+    "answer" : "A troubleshooting guide asks a question at a time and says what fixes it. Open Troubleshooting from Upkeep › Do the Work, from How It Works, or from Drawings & Schematics › •••.\n\nTo make one:\n• New Guide, then Blank Guide, to write your own.\n• From a Photo of a Page…: a manual's fault-finding table is read into questions and fixes for you to check.\n• From Your Manuals: tap a troubleshooting page Read My Manual found, then Make a Guide.\n• Starters, to Change: four ready to make your own.\n• Add a Step From a Past Fix uses what fixed it before.\n\nRun a guide One at a Time or as a Flow Chart. Not sure, or not safe? Call an Expert is on every step, and a step can be marked Yes Means Call an Expert. Keep It as a Fault saves what you found, and a guide can be printed.",
+    "category" : "8. Maintenance",
+    "imageName" : "stethoscope",
+    "isSysImg" : true,
+    "order" : 29,
+    "question" : "How do troubleshooting guides work?"
+  },
+  {
+    "answer" : "The Safety Plan shows each deck's plan with the safety gear on it as symbols, and a key saying where each piece is, for crew joining the boat. Some countries ask for one. Open it from Safety, from Papers, or from Drawings & Schematics › •••.\n\nIt's drawn from Gear: what's listed, where it's stowed and its pins. Pin the safety gear on the Boat Map or a deck's layout and it shows on the plan. Add New Safety Gear… and Add Gear Already Listed… are on the plan too.\n\nPrinted With It adds up to 3 checklists in a box under the gear, such as starting the engine or man overboard. Then:\n• Print or Share…\n• Keep a Copy in Ship's Papers, dated.\n• Give to a Crew Member…: a dated copy is kept on their record, showing who had the plan and when.",
+    "category" : "10. Safety",
+    "imageName" : "lifepreserver",
+    "isSysImg" : true,
+    "order" : 7,
+    "question" : "What is the Safety Plan?"
+  },
+  {
+    "answer" : "Yes. Type “where is the” and what you're looking for, such as where is the impeller, and Find answers with the place it's stowed and the map, with the pin. It works for gear, spares, tools and equipment.\n\nFind also searches what your papers say: the text of manuals and other papers. A result from a manual opens it at the page.",
+    "category" : "3. Navigation",
+    "imageName" : "mappin.and.ellipse",
+    "isSysImg" : true,
+    "order" : 24,
+    "question" : "Can Find tell me where something is?"
+  },
+  {
+    "answer" : "The Notices to Mariners tile on the Helm shows the US Coast Guard's Local Notices to Mariners near the boat: bridge works, buoys moved or off station, hazards and events. Tap it for the list and a map with each one marked. Choose how far out to look, up to 20 miles. A notice you've read can be hidden.\n\nThey're for US waters, where the boat is or was last logged.",
+    "category" : "3. Navigation",
+    "imageName" : "exclamationmark.triangle",
+    "isSysImg" : true,
+    "order" : 25,
+    "question" : "What are Notices to Mariners on the Helm?"
+  },
+  {
+    "answer" : "On a piece of equipment's page, tap ••• › Read Its Label…, and take a picture of its nameplate or label. It reads the maker, model, serial number and year, for you to check before they're saved. On safety gear (a flare pack, an EPIRB, a life raft) it reads the expiry date too.",
+    "category" : "5.2 Gear & Spares",
+    "imageName" : "text.viewfinder",
+    "isSysImg" : true,
+    "order" : 14,
+    "question" : "How do I read a nameplate into a piece of gear?"
+  },
+  {
+    "answer" : "Share the marina's booking confirmation email with Boat Manager. It reads the dates, slip, rate, and the codes and arrival notes (gate, Wi-Fi, showers, how to come in, cancellation terms), for you to check.\n\nChoose the voyage stop it's for and tap Save to the Stop. The codes go in the stop's note, which crew on a shared boat can read. With no voyage planned yet, Keep as a Paper keeps it in Papers instead.",
+    "category" : "5.3 Logs",
+    "imageName" : "envelope.open",
+    "isSysImg" : true,
+    "order" : 114,
+    "question" : "How do I add a marina booking to a voyage?"
+  },
+  {
+    "answer" : "Each main screen's top bar can carry buttons to two other places you go often: Gear and Upkeep from Drawings & Schematics, say. Choose them in Me › Appearance › Top Bar Shortcuts, a screen at a time. Long press a shortcut on the bar to change it.",
+    "category" : "9. Settings",
+    "imageName" : "arrow.turn.up.right",
+    "isSysImg" : true,
+    "order" : 121,
+    "question" : "What are Top Bar Shortcuts?"
+  },
+  {
+    "answer" : "Yes. Open the job in its book in the Library and tap Edit. Change its name, interval, first service, steps, parts, the manual page, For a mechanic, or its notes.\n\nYour edit is kept when the book is updated: the jobs you haven't changed take the update, yours stay as you made them. An edited job shows Edited; Back to the Book's puts it back as the book has it. The jobs made from the book on your equipment are offered the change; any you edited there keep yours.",
+    "category" : "8. Maintenance",
+    "imageName" : "pencil",
+    "isSysImg" : true,
+    "order" : 30,
+    "question" : "Can I change a job in a book?"
   }
 ]
