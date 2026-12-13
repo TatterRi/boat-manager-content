@@ -1,0 +1,34 @@
+The Maintenance Map: each piece of equipment pinned where it really is, red when a job is overdue. Drawings & Schematics for every drawing of the boat. Upkeep in four parts, with Do the Work, faults and how each system works. Troubleshooting guides, jobs the yard does, the Maintenance Record, and a Safety Plan for your crew.
+
+THE MAINTENANCE MAP
+Each piece of equipment with jobs gets a pin where it really is: the seacock in the corner, not just the engine room. Pins are red with a job overdue and orange when one is due soon, and Start Work opens from a pin. Give pins a short name or your own code, or number them with a key under the map, the numbers moved out to clear space with a line to the pin as a parts manual does, and the key in the order you choose. Pinch to zoom in and place a pin exactly. Print the drawing with its key to put up in the engine room.
+
+DRAWINGS & SCHEMATICS
+Keep as many drawings as the boat has: a layout for each deck, the engine room, a wiring diagram or plumbing schematic. Add a picture or a file, choose pages from a paper, or let Read My Drawings find a manual's drawing pages and file them. Zoom in, keep notes on a drawing, and open the original at its page. On a schematic a pin is where the part sits in the circuit.
+
+UPKEEP IN FOUR PARTS
+Upkeep is now Dashboard, Planned, Do the Work and History. Do the Work holds Start Work, a planned or overdue job, a checklist, and Something's Wrong: report a fault, then Record the Fix and what caused it. How It Works shows a system's gear on its drawing, its shut-offs, its troubleshooting, and the spares for it and where they're stowed.
+
+JOBS THE YARD DOES
+A job can be one a mechanic usually does. Planned groups jobs by who has them: yours, with a vendor, and the haul-out. A hired job keeps its vendor, where it's got to and the estimate, and Send to a Technician goes from the job itself.
+
+TROUBLESHOOTING GUIDES
+Write your own, take one from a photo or a manual's fault-finding pages, or start from one of four. Follow it a step at a time or as a flow chart, with Call an Expert when it's beyond you, and print it.
+
+THE RECORD
+History opens with what upkeep has cost and what's been done, each figure tapping through to its jobs, and makes a Maintenance Record PDF for a buyer or a surveyor.
+
+SAFETY PLAN
+Each deck's plan with the safety gear on it as symbols, a key saying where each piece is, and the checklists you choose. It's drawn from the gear and its pins, so it's never out of date. Print it or share it, keep a dated copy in Ship's Papers, or give one to a crew member.
+
+FIND MORE
+Find searches what your papers say, not only their names, and opens a manual at the page. Ask "Where is the…" and it answers with the map.
+
+NOTICES TO MARINERS
+A Helm tile and a page with the Coast Guard's notices near the boat, marked on a map, up to 20 miles out.
+
+MARINA BOOKINGS
+Share a marina's booking email with Boat Manager: its dates, slip, rate and codes go on the voyage stop, for you to check first.
+
+SMALLER THINGS
+Papers has three shelves, Ship's Papers, Manuals and Receipts, and Expenses has a Receipts tab. A piece of gear can be kept in several places with a count in each, linked as a part of another, duplicated, or split into one for each engine. Equipment can be listed by system, and Upkeep filtered by it. A job in a Library book can be edited, and keeps your edit when the book is updated. The Maintenance Log has a heading for each month, and long lists open faster.
