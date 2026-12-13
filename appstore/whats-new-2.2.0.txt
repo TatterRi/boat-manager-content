@@ -4,16 +4,16 @@ EQUIPMENT ON YOUR DRAWINGS
 Pin a piece of equipment on a drawing, where it really is: the seacock in the corner, not just the engine room. A pin goes only where you put it: slide the drawing under a cross and zoom in to place it exactly. Pins are red with a job overdue and orange when one is due soon, and Start Work opens from a pin. Give pins a short name or your own code, or number them with a key, the numbers moved out to clear space with a line to the pin as a parts manual does, and the key in the order you choose. Print the drawing with its key to put up in the engine room.
 
 DRAWINGS & SCHEMATICS
-Keep as many drawings as the boat has: a layout for each deck, the engine room, a wiring diagram or plumbing schematic. Add a picture or a file, choose pages from a paper, or let Read My Drawings find a manual's drawing pages and file them. Zoom in, keep notes on a drawing, and open the original at its page. On a schematic a pin is where the part sits in the circuit.
+Keep as many drawings as the boat has: a layout for each deck, the engine room, a wiring diagram or plumbing schematic. Add a picture or a file, choose pages from a paper, or have a manual's drawing pages found and filed for you. Zoom in, keep notes on a drawing, and open the original at its page. On a schematic a pin is where the part sits in the circuit.
 
 UPKEEP IN FOUR PARTS
-Upkeep is now Dashboard, Planned, Do the Work and History, each opening with what you do there. Something's Wrong takes a fault through Record It, Do It and Test It. How It Works takes a system in seven steps: what it's for, what it's made of, how it's joined together, how to make it safe, how it's maintained, working on it, and what to do when it isn't working right.
+Upkeep is now Dashboard, Planned, Do the Work and History, each opening with what you do there. Something's Wrong takes a fault through Record It, Do It and Test It. How It Works takes a system in seven steps: what it's for, what it's made of, how it's joined together, how to make it safe, how it's maintained, working on it, and what to do when it isn't working right. Choose the tiles under each band, and group Planned by who has the job, when it's due or its system.
 
 JOBS THE YARD DOES
-A job can be one a mechanic usually does. Planned groups jobs by who has them: yours, with a vendor, and the haul-out. A hired job keeps its vendor, where it's got to and the estimate, and Send to a Technician goes from the job itself.
+A job can be one a mechanic usually does. Planned groups jobs by who has them: yours, with a vendor, and the haul-out. A hired job keeps its vendor, where it's got to and the estimate, and Send to a Technician goes from the job itself. Keep the estimate with the job, under Estimates and Papers.
 
 TROUBLESHOOTING GUIDES
-Write your own, take one from a photo or a manual's fault-finding pages, or start from one of four. Follow it a step at a time or as a flow chart, with Call an Expert when it's beyond you, and print it.
+Write your own, take one from a photo or a manual's fault-finding pages, or start from one of four. A manual that lists each complaint with its causes makes a guide for each. Follow it a step at a time or as a flow chart, with Call an Expert when it's beyond you, and print it.
 
 THE RECORD
 History opens with what upkeep has cost and what's been done, each figure tapping through to its jobs, and makes a Maintenance Record PDF for a buyer or a surveyor.
@@ -31,4 +31,4 @@ MARINA BOOKINGS
 Share a marina's booking email with Boat Manager: its dates, slip, rate and codes go on the voyage stop, for you to check first.
 
 SMALLER THINGS
-Papers has three shelves, Ship's Papers, Manuals and Receipts, and Expenses has a Receipts tab. A piece of gear can be kept in several places with a count in each, linked as a part of another, duplicated, or split into one for each engine. Equipment can be listed by system, and Upkeep filtered by it. A job in a Library book can be edited, and keeps your edit when the book is updated. The Maintenance Log has a heading for each month, and long lists open faster.
+Read Its Manual on a piece of equipment takes a manual's service jobs, drawings, troubleshooting pages and a checklist from one place. Papers has three shelves, Ship's Papers, Manuals and Receipts, and Expenses has a Receipts tab. A piece of gear can be kept in several places with a count in each, linked as a part of another, duplicated, or split into one for each engine. Equipment can be listed by system, and Upkeep filtered by it. A job in a Library book can be edited, and keeps your edit when the book is updated. The Maintenance Log has a heading for each month, and long lists open faster.
