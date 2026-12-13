@@ -1,13 +1,13 @@
-The Maintenance Map: each piece of equipment pinned where it really is, red when a job is overdue. Drawings & Schematics for every drawing of the boat. Upkeep in four parts, with Do the Work, faults and how each system works. Troubleshooting guides, jobs the yard does, the Maintenance Record, and a Safety Plan for your crew.
+Equipment pinned on your drawings, where it really is, red when a job is overdue. Drawings & Schematics for every drawing of the boat. Upkeep in four parts, with Do the Work, faults and how each system works. Troubleshooting guides, jobs the yard does, the Maintenance Record, and a Safety Plan for your crew.
 
-THE MAINTENANCE MAP
-Each piece of equipment with jobs gets a pin where it really is: the seacock in the corner, not just the engine room. Pins are red with a job overdue and orange when one is due soon, and Start Work opens from a pin. Give pins a short name or your own code, or number them with a key under the map, the numbers moved out to clear space with a line to the pin as a parts manual does, and the key in the order you choose. Pinch to zoom in and place a pin exactly. Print the drawing with its key to put up in the engine room.
+EQUIPMENT ON YOUR DRAWINGS
+Pin a piece of equipment on a drawing, where it really is: the seacock in the corner, not just the engine room. A pin goes only where you put it: slide the drawing under a cross and zoom in to place it exactly. Pins are red with a job overdue and orange when one is due soon, and Start Work opens from a pin. Give pins a short name or your own code, or number them with a key, the numbers moved out to clear space with a line to the pin as a parts manual does, and the key in the order you choose. Print the drawing with its key to put up in the engine room.
 
 DRAWINGS & SCHEMATICS
 Keep as many drawings as the boat has: a layout for each deck, the engine room, a wiring diagram or plumbing schematic. Add a picture or a file, choose pages from a paper, or let Read My Drawings find a manual's drawing pages and file them. Zoom in, keep notes on a drawing, and open the original at its page. On a schematic a pin is where the part sits in the circuit.
 
 UPKEEP IN FOUR PARTS
-Upkeep is now Dashboard, Planned, Do the Work and History. Do the Work holds Start Work, a planned or overdue job, a checklist, and Something's Wrong: report a fault, then Record the Fix and what caused it. How It Works shows a system's gear on its drawing, its shut-offs, its troubleshooting, and the spares for it and where they're stowed.
+Upkeep is now Dashboard, Planned, Do the Work and History, each opening with what you do there. Something's Wrong takes a fault through Record It, Do It and Test It. How It Works takes a system in seven steps: what it's for, what it's made of, how it's joined together, how to make it safe, how it's maintained, working on it, and what to do when it isn't working right.
 
 JOBS THE YARD DOES
 A job can be one a mechanic usually does. Planned groups jobs by who has them: yours, with a vendor, and the haul-out. A hired job keeps its vendor, where it's got to and the estimate, and Send to a Technician goes from the job itself.

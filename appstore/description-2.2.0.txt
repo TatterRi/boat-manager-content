@@ -3,7 +3,7 @@ Every detail of every boat you run, in one place: the log, upkeep, gear, papers,
 Built by a former USCG-credentialed Master Mariner and ex-Royal Navy officer, over several thousand miles underway.
 
 NEW IN 2.2
-• The Maintenance Map: each piece of equipment pinned where it really is, red when a job is overdue
+• Equipment pinned on your drawings, where it really is, red when a job is overdue
 • Drawings & Schematics, troubleshooting guides, and a Safety Plan for your crew
 • Upkeep in four parts: Dashboard, Planned, Do the Work and History
 
