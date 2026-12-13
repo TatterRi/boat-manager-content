@@ -1320,7 +1320,7 @@
     "question" : "What is a book in the Library?"
   },
   {
-    "answer" : "Yes. Put the manual's PDF in Papers, then on the equipment page choose Add Jobs › Read My Manual. It finds the maintenance table, reads each job and its interval, and shows you a draft to check before anything is added; each job keeps the manual's page. It uses Apple Intelligence, so it needs a device that has it. Where it can't read the manual, you can type the table in instead.",
+    "answer" : "Yes. Attach the manual's PDF to the equipment, then on its page choose Read Its Manual, under Manuals and Drawings, and Its Service Jobs. It finds the maintenance table, reads each job and its interval, and shows you a draft to check before anything is added; each job keeps the manual's page. It uses Apple Intelligence, so it needs a device that has it. Where it can't read the manual, you can type the table in instead.\n\nThe same page takes the rest of what a manual holds: its drawings, its troubleshooting and torque pages, a troubleshooting guide made from those pages, and a checklist. A manual's own page in Papers has it too, as Read This Manual. Add Jobs › Read My Manual is a shortcut to the service jobs.",
     "category" : "8. Maintenance",
     "imageName" : "doc.text.magnifyingglass",
     "isSysImg" : true,
@@ -1784,7 +1784,7 @@
     "question" : "My boat has three, four or five engines."
   },
   {
-    "answer" : "On an engine's page, Attachments offers Get the Owner's Manual from Yamaha, Mercury, Suzuki, Honda or Tohatsu when no manual is attached. It opens that maker's own manuals page. Save the PDF to Papers, and Read My Manual can read its maintenance table.",
+    "answer" : "On an engine's page, Attachments offers Get the Owner's Manual from Yamaha, Mercury, Suzuki, Honda or Tohatsu when no manual is attached. It opens that maker's own manuals page. Save the PDF to Papers and attach it to the engine. Read Its Manual on the engine's page then reads its maintenance table, its drawings and its troubleshooting pages.",
     "category" : "8. Maintenance",
     "imageName" : "doc.text",
     "isSysImg" : true,
@@ -1872,7 +1872,7 @@
     "question" : "How do I number the pins with a key?"
   },
   {
-    "answer" : "Upkeep has four parts, along its top. Each opens with a blue band for the thing you do there, and tiles under it for the rest:\n• Dashboard: what's due, overdue and coming up, at a glance. The band is Start Work.\n• Planned: the jobs ahead, grouped by who has them: Mine, With a Vendor and The Haul-Out, with a line of how many are planned, overdue and budgeted. The band is Plan a Job; the tiles are Projects, Season Outlook, Library and Checklists.\n• Do the Work: the band is Something's Wrong; the tiles are Start Work, Planned Job and Checklist. How It Works and Drawings & Schematics are under Know the Boat.\n• History: every job logged, with a heading for each month. The band is Log Maintenance; the tiles are The Record, Checklist and Safety Check.",
+    "answer" : "Upkeep has four parts, along its top. Each opens with a blue band for the thing you do there, and tiles under it for the rest:\n• Dashboard: what's due, overdue and coming up, at a glance. The band is Start Work.\n• Planned: the jobs ahead, with a line of how many are planned, overdue and budgeted. Group By lists them by who has them (Mine, With a Vendor and The Haul-Out), by when they're due, or by system. The band is Plan a Job; the tiles at first are Projects, Season Outlook, Library and Checklists.\n• Do the Work: the band is Something's Wrong; the tiles at first are Start Work, Planned Job and Checklist. How It Works and Drawings & Schematics are under Know the Boat.\n• History: every job logged, with a heading for each month. The band is Log Maintenance; the tiles at first are The Record, Checklist and Safety Check.\n\nThe tiles under Planned, Do the Work and History are yours to choose. Tap the sliders tile at the end of the row, drag them into order and switch on the ones you use; the first four switched on are shown.",
     "category" : "5.4 Upkeep",
     "imageName" : "square.grid.2x2",
     "isSysImg" : true,
@@ -1896,7 +1896,7 @@
     "question" : "What is How It Works?"
   },
   {
-    "answer" : "Open the planned job and turn on Someone Else Does It. Choose who does it, where it's got to and the estimate. Planned then lists it under With a Vendor, apart from your own jobs; jobs for the yard are under The Haul-Out.\n\nSend to a Technician… on the job asks for it, with the equipment's details and history. A job in a book can be marked as one usually done by a mechanic, and shows For a mechanic.",
+    "answer" : "Open the planned job and turn on Someone Else Does It. Choose who does it, where it's got to and the estimate. Planned, grouped by Who Has It, then lists it under With a Vendor, apart from your own jobs; jobs for the yard are under The Haul-Out. Estimates and Papers on the job keeps the yard's estimate or quote with it.\n\nSend to a Technician… on the job asks for it, with the equipment's details and history. A job in a book can be marked as one usually done by a mechanic, and shows For a mechanic.",
     "category" : "5.4 Upkeep",
     "imageName" : "person.badge.key",
     "isSysImg" : true,
@@ -1912,7 +1912,7 @@
     "question" : "What is The Record?"
   },
   {
-    "answer" : "A troubleshooting guide asks a question at a time and says what fixes it. Open Troubleshooting from Upkeep › Do the Work, from a system's page in How It Works, or from Drawings & Schematics.\n\nTo make one:\n• New Guide, then Blank Guide, to write your own.\n• From a Photo of a Page…: a manual's fault-finding table is read into questions and fixes for you to check.\n• From Your Manuals: tap a troubleshooting page Read My Manual found, then Make a Guide.\n• Starters, to Change: four ready to make your own.\n• Add a Step From a Past Fix uses what fixed it before.\n\nRun a guide One at a Time or as a Flow Chart. Not sure, or not safe? Call an Expert is on every step, and a step can be marked Yes Means Call an Expert. Keep It as a Fault saves what you found, and a guide can be printed.",
+    "answer" : "A troubleshooting guide asks a question at a time and says what fixes it. Open Troubleshooting from Upkeep › Do the Work, from a system's page in How It Works, or from Drawings & Schematics.\n\nTo make one:\n• New Guide, then Blank Guide, to write your own.\n• From a Photo of a Page…: a manual's fault-finding table is read into questions and fixes for you to check.\n• From Your Manuals: New Guide › Search a Manual… looks through a manual's PDF for its troubleshooting pages and lists them; tap Make a Guide on one. A page that lists each complaint over its likely causes, as an outboard's manual does, makes a guide for each complaint, with each cause a question to ask. Read Its Manual on the equipment's page runs the same search.\n• Starters, to Change: four ready to make your own.\n• Add a Step From a Past Fix uses what fixed it before.\n\nRun a guide One at a Time or as a Flow Chart. Not sure, or not safe? Call an Expert is on every step, and a step can be marked Yes Means Call an Expert. Keep It as a Fault saves what you found, and a guide can be printed.",
     "category" : "8. Maintenance",
     "imageName" : "stethoscope",
     "isSysImg" : true,
