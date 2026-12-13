@@ -1792,7 +1792,7 @@
     "question" : "Where is my outboard's owner's manual?"
   },
   {
-    "answer" : "The Boat Map is a plan of your boat with a pin for each place things are stowed: lockers, lazarette, bilge, under a berth. Open it from the Boat Map button on the main screen, or from Gear. The first time, choose a plan: a sailboat, catamaran, powerboat, trawler or center console outline, or your own picture of the boat (a plan view works best, bow to the right). You can change it later from ••• › Change the Plan.\n\nTap a pin to see what's stowed there. The places start from the outline's areas and the Stowed places your gear, spares and tools already use. The Places list under the map shows them A to Z; tap Hide the Places List to fold it away. The bow-up button turns the plan.",
+    "answer" : "The Boat Map is a plan of your boat with a pin for each place things are stowed: lockers, lazarette, bilge, under a berth. Open it from the Boat Map button on the main screen, or from Gear. The first time, choose a plan: a sailboat, catamaran, powerboat, trawler or center console outline, or your own picture of the boat (a plan view works best, bow to the right). You can change it later with the Change Plan tile under the plan.\n\nTap a pin to see what's stowed there. The places start from the outline's areas and the Stowed places your gear, spares and tools already use. They're listed A to Z under the plan, or beside it on a wide screen; the pin button on a place rings it on the plan. The bow-up button turns the plan.",
     "category" : "5.2 Gear & Spares",
     "imageName" : "map",
     "isSysImg" : true,
@@ -1800,7 +1800,7 @@
     "question" : "What is the Boat Map?"
   },
   {
-    "answer" : "Tap Edit on the Boat Map. Drag a pin to where that place is; a pin dropped in one of the outline's areas takes that area's name. Tap a pin to choose its deck, Rename it, Take Off the Plan or Hide it. A place with no pin is under Not Placed Yet: tap Place, then drag its pin. ••• › Add a Place adds a new one. Tap ✓ when you're done.\n\nOne plan covers every deck: a pin's colour shows its deck, purple for an upper deck (flybridge, tower, hardtop), blue for the main deck and brown for below. A key appears under the map once a pin is off the main deck.",
+    "answer" : "Tap Pin Places, the blue band under the plan. Tap the plan where a place is to pin it there, or drag a pin to move it; a pin dropped in one of the outline's areas takes that area's name. Tap a pin to choose its deck, Rename it, Take Off the Plan or Hide it. A place with no pin is under Not Placed Yet. The Add a Place tile adds a new one. Tap Done when you've finished.\n\nOn one plan, a pin's colour shows its deck: purple for an upper deck (flybridge, tower, hardtop), blue for the main deck and brown for below. A boat with more than one deck can have a plan for each: tap Deck's Plan to add one, then choose the deck under the plan.",
     "category" : "5.2 Gear & Spares",
     "imageName" : "mappin.and.ellipse",
     "isSysImg" : true,
@@ -1848,7 +1848,7 @@
     "question" : "Why didn't my passage appear on noforeignland?"
   },
   {
-    "answer" : "Drawings & Schematics keeps every drawing of the boat: a layout for each deck, the engine room, a wiring diagram, a plumbing or fuel schematic. It's on the main screen, or in its ••• menu if you've arranged it off.\n\nTo add one, tap + :\n• A Picture or File: a photo, a scan or a PDF.\n• From Papers: pages from a paper of type Drawings in Papers. The page is copied; the paper stays as it is.\n• From a Manual: Read My Drawings finds a manual's drawing pages and files them as drawings for you to check.\n\nOpen a drawing to zoom in, keep Notes on it (a wire moved, a breaker relabelled), or Open the Original at its page. ••• on the drawing's row sets its Name and Kind. ••• at the top goes to the Maintenance Map, the Boat Map, the Safety Plan and Troubleshooting.\n\nThe Boat Map is for stowage: where things are kept. The Maintenance Map is for equipment and its jobs.",
+    "answer" : "Drawings & Schematics keeps every drawing of the boat. It's on the main screen, or in its ••• menu if you've arranged it off. The page is in sections:\n• Plans: the whole boat and a plan for each deck, with the Boat Map and the Safety Plan.\n• Drawings: the engine room, a locker, anything drawn over the hull.\n• Schematics: wiring, plumbing and fuel diagrams, each for its system.\n• Troubleshooting: your guides.\n\n••• › Arrange Sections… puts them in your order and hides the ones you don't use.\n\nTo add one, tap Add a Drawing:\n• A Picture or File: a photo, a scan or a PDF.\n• From Papers: pages from a paper of type Drawings in Papers. The page is copied; the paper stays as it is.\n• From a Manual: Read My Drawings finds a manual's drawing pages and files them as drawings for you to check.\n\nOpen a drawing to zoom in, pin equipment on it, keep Notes on it (a wire moved, a breaker relabelled), or open the Original at its page.\n\nThe Boat Map is for stowage: where things are kept. A drawing is for equipment and its jobs.",
     "category" : "5.2 Gear & Spares",
     "imageName" : "square.3.layers.3d",
     "isSysImg" : true,
@@ -1856,15 +1856,15 @@
     "question" : "What is Drawings & Schematics?"
   },
   {
-    "answer" : "The Maintenance Map pins each piece of equipment with jobs where it really is: the seacock in the corner of the engine room, not just the engine room. Open it from Drawings & Schematics › ••• › Maintenance Map, or from How It Works in Upkeep.\n\nA pin is red when one of its jobs is overdue and orange when one is due soon. Tap a pin to see its jobs and Start Work there. Choose a drawing at the top, and narrow the pins to one system or to Show Only Due.\n\nTo place a piece, tap Edit, find it under Not on the Plan Yet and tap Place, then drag its pin to where it is. Pinch to zoom in to place it exactly. On a schematic, a pin is where the part sits in the circuit, not where it is aboard.\n\n••• › Print This Drawing… prints the drawing with its key, to put up in the engine room.",
+    "answer" : "A pin puts a piece of equipment where it really is: the seacock in the corner of the engine room, not just the engine room. A pin is only where you put it; nothing is pinned for you.\n\nFrom the equipment: open its page, and under Manuals and Drawings tap Pin on a Drawing…. Choose the drawing that shows it best, slide the drawing until the cross is on the spot, pinch to zoom in as close as you need, and tap ✓.\n\nFrom the drawing: open it in Drawings & Schematics, tap Pin Equipment (the blue band under it), then tap the drawing where the piece is and choose it. Drag a pin to move it; tap it for Remove. Tap Done when you've finished. On a schematic, a pin is where the part sits in the circuit, not where it is aboard.\n\nA pin is red when one of its jobs is overdue and orange when one is due soon. Tap a pin to see its jobs and Start Work there. Show, under the drawing, narrows the pins to one system or to Show Only Due. The key lists what's pinned, beside the drawing on a wide screen.\n\nThe tiles under the band: Close-up cuts a part of the drawing to work on larger, Print prints it with its key to put up in the engine room, and This Drawing sets its name and kind.",
     "category" : "8. Maintenance",
     "imageName" : "map",
     "isSysImg" : true,
     "order" : 27,
-    "question" : "What is the Maintenance Map?"
+    "question" : "How do I pin equipment on a drawing?"
   },
   {
-    "answer" : "On the Maintenance Map, set Pin Labels to Numbers, with a Key. Each pin shows a number and the Key under the map says what each one is. Names shows a short name instead (tap a pin in Edit to give it one, or your own code to match a drawing aboard), and None shows plain pins.\n\nWhere pins crowd together, tap Edit and Move Crowded Numbers Out: the numbers move to a column beside them, each with a thin line back to its pin, as a parts manual does. You can drag any number where you want it, or tap it for Number Back on the Pin.\n\nTo put the key in your own order, tap Edit and drag the rows. Back to System Order undoes it. Each drawing keeps its own numbers, lines and order, and the printed drawing has them too.",
+    "answer" : "On a drawing, tap Show under it and set Pin Labels to Numbers, with a Key. Each pin shows a number and the key says what each one is. Names shows a short name instead (tap a pin in Edit to give it one, or your own code to match a drawing aboard), and None shows plain pins.\n\nWhere pins crowd together, tap Edit and Move Crowded Numbers Out: the numbers move to a column beside them, each with a thin line back to its pin, as a parts manual does. You can drag any number where you want it, or tap it for Number Back on the Pin.\n\nTo put the key in your own order, tap Edit and drag the rows. Back to System Order undoes it. Each drawing keeps its own numbers, lines and order, and the printed drawing has them too.",
     "category" : "8. Maintenance",
     "imageName" : "number.circle",
     "isSysImg" : true,
@@ -1872,7 +1872,7 @@
     "question" : "How do I number the pins with a key?"
   },
   {
-    "answer" : "Upkeep has four parts, along its top:\n• Dashboard: what's due, overdue and coming up, at a glance.\n• Planned: the jobs ahead, grouped by who has them: Mine, With a Vendor and The Haul-Out.\n• Do the Work: Start Work, Do a Planned or Overdue Job, Run a Checklist, Something's Wrong… and How It Works.\n• History: The Record, then every job logged, with a heading for each month.",
+    "answer" : "Upkeep has four parts, along its top. Each opens with a blue band for the thing you do there, and tiles under it for the rest:\n• Dashboard: what's due, overdue and coming up, at a glance. The band is Start Work.\n• Planned: the jobs ahead, grouped by who has them: Mine, With a Vendor and The Haul-Out, with a line of how many are planned, overdue and budgeted. The band is Plan a Job; the tiles are Projects, Season Outlook, Library and Checklists.\n• Do the Work: the band is Something's Wrong; the tiles are Start Work, Planned Job and Checklist. How It Works and Drawings & Schematics are under Know the Boat.\n• History: every job logged, with a heading for each month. The band is Log Maintenance; the tiles are The Record, Checklist and Safety Check.",
     "category" : "5.4 Upkeep",
     "imageName" : "square.grid.2x2",
     "isSysImg" : true,
@@ -1880,7 +1880,7 @@
     "question" : "What are Upkeep's four parts?"
   },
   {
-    "answer" : "In Upkeep › Do the Work, tap Something's Wrong…. Say what it does, in your own words (any sound or smell, and when), and choose the equipment if you know it. The fault stays under Open Faults until it's dealt with.\n\nOpen the fault to see the equipment's troubleshooting guides and manual pages, and what went wrong on it before and what fixed it. Then:\n• Record the Fix logs it as maintenance: what caused it, what you did, who did it and the cost. The fault closes with it.\n• Send to a Technician… sends it, with the equipment's details and history.\n• It Wasn't a Fault closes it with nothing logged.",
+    "answer" : "In Upkeep › Do the Work, tap Something's Wrong. Say what it does, in your own words (any sound or smell, and when), and choose the equipment if you know it. The fault stays under Open Faults until it's dealt with.\n\nA fault is a guide in three steps, along its top:\n• Record It: what you saw, on which equipment.\n• Do It: the equipment's troubleshooting guides and manual pages, and what went wrong on it before and what fixed it. Record the Fix logs it as maintenance: what caused it, what you did, who did it and the cost. Send to a Technician sends it instead, with the equipment's details and history. It Wasn't a Fault closes it with nothing logged.\n• Test It: run it and tap It Works, or Still Wrong to open the fault again. The test is kept as a line on the fix.",
     "category" : "5.4 Upkeep",
     "imageName" : "exclamationmark.bubble",
     "isSysImg" : true,
@@ -1888,7 +1888,7 @@
     "question" : "How do I report a fault and record the fix?"
   },
   {
-    "answer" : "How It Works, in Upkeep › Do the Work, takes a system at a time: fuel, raw water, electrical and so on. For each it shows its drawings, its gear (each with Show on the Map), Where to Shut It Off, its manuals, its troubleshooting guides, its open faults, and the spares aboard for it and where they're stowed.\n\nA piece's system is on its page; one not set is guessed from its type and name.",
+    "answer" : "How It Works, in Upkeep › Do the Work, takes a system at a time: fuel, raw water, electrical and so on. Each system is one page in seven numbered steps:\n1 What It's For.\n2 What It's Made Of: its gear.\n3 How It's Joined Together: its schematic, shown open, and its other drawings.\n4 How to Make It Safe: where to shut it off.\n5 How It's Maintained: its jobs and manuals.\n6 Make a Plan, Do Some Work: Work on the system starts work on its gear.\n7 If It Isn't Working Right: its troubleshooting guides and open faults.\n\nThe tiles at the top add to it: Add a Drawing, Add Gear (gear the boat has already), New Guide, and Arrange to reorder or hide the steps.\n\nA piece's system is on its page; one not set is guessed from its type and name.",
     "category" : "5.4 Upkeep",
     "imageName" : "point.3.connected.trianglepath.dotted",
     "isSysImg" : true,
@@ -1912,7 +1912,7 @@
     "question" : "What is The Record?"
   },
   {
-    "answer" : "A troubleshooting guide asks a question at a time and says what fixes it. Open Troubleshooting from Upkeep › Do the Work, from How It Works, or from Drawings & Schematics › •••.\n\nTo make one:\n• New Guide, then Blank Guide, to write your own.\n• From a Photo of a Page…: a manual's fault-finding table is read into questions and fixes for you to check.\n• From Your Manuals: tap a troubleshooting page Read My Manual found, then Make a Guide.\n• Starters, to Change: four ready to make your own.\n• Add a Step From a Past Fix uses what fixed it before.\n\nRun a guide One at a Time or as a Flow Chart. Not sure, or not safe? Call an Expert is on every step, and a step can be marked Yes Means Call an Expert. Keep It as a Fault saves what you found, and a guide can be printed.",
+    "answer" : "A troubleshooting guide asks a question at a time and says what fixes it. Open Troubleshooting from Upkeep › Do the Work, from a system's page in How It Works, or from Drawings & Schematics.\n\nTo make one:\n• New Guide, then Blank Guide, to write your own.\n• From a Photo of a Page…: a manual's fault-finding table is read into questions and fixes for you to check.\n• From Your Manuals: tap a troubleshooting page Read My Manual found, then Make a Guide.\n• Starters, to Change: four ready to make your own.\n• Add a Step From a Past Fix uses what fixed it before.\n\nRun a guide One at a Time or as a Flow Chart. Not sure, or not safe? Call an Expert is on every step, and a step can be marked Yes Means Call an Expert. Keep It as a Fault saves what you found, and a guide can be printed.",
     "category" : "8. Maintenance",
     "imageName" : "stethoscope",
     "isSysImg" : true,
@@ -1920,7 +1920,7 @@
     "question" : "How do troubleshooting guides work?"
   },
   {
-    "answer" : "The Safety Plan shows each deck's plan with the safety gear on it as symbols, and a key saying where each piece is, for crew joining the boat. Some countries ask for one. Open it from Safety, from Papers, or from Drawings & Schematics › •••.\n\nIt's drawn from Gear: what's listed, where it's stowed and its pins. Pin the safety gear on the Boat Map or a deck's layout and it shows on the plan. Add New Safety Gear… and Add Gear Already Listed… are on the plan too.\n\nPrinted With It adds up to 3 checklists in a box under the gear, such as starting the engine or man overboard. Then:\n• Print or Share…\n• Keep a Copy in Ship's Papers, dated.\n• Give to a Crew Member…: a dated copy is kept on their record, showing who had the plan and when.",
+    "answer" : "The Safety Plan shows each deck's plan with the safety gear on it as symbols, and a key saying where each piece is, for crew joining the boat. Some countries ask for one. Open it from Safety, from Papers, or from Drawings & Schematics › Plans.\n\nIt's drawn from Gear: what's listed, and where you've pinned it. A piece not on a plan yet says so in the key: tap Add beside it (and choose the deck's plan, if the boat has more than one), then slide the plan until the cross is on the spot and tap ✓. Tap Edit to work on the plan itself: drag a symbol to move it, or tap it for Set the Spot Exactly…, to show it as another kind, or Leave Off the Plan. A piece is on one deck's plan only. Add New Safety Gear… and Add Gear Already Listed… are on the plan too.\n\nPrinted With It adds up to 3 checklists in a box under the gear, such as starting the engine or man overboard. Then:\n• Print or Share…\n• Keep a Copy in Ship's Papers, dated.\n• Give to a Crew Member…: a dated copy is kept on their record, showing who had the plan and when.",
     "category" : "10. Safety",
     "imageName" : "lifepreserver",
     "isSysImg" : true,
