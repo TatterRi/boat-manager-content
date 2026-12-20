@@ -201,7 +201,7 @@
       },
       "since" : "2.1",
       "text" : "The job’s next due date moves on, the spares used come off the count, and its cost is an expense linked to the job. The to-do is on the list, and in the \"Boat Manager 2\" list in Apple Reminders.",
-      "title" : "You’ve Just Done Something",
+      "title" : "You’ve Just Fixed Something",
       "verified" : true,
       "video" : "job-done.mp4"
     },
