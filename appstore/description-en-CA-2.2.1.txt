@@ -1,0 +1,51 @@
+Your boat, remembered: where you went, what you fixed, what it cost and what needs doing next. One app for the whole boat, whether she's a weekend boat, your home or your living. On iPhone, iPad and Mac, with or without a signal.
+
+• It doesn't stop at the reminder: it shows you where on the boat's own drawing and takes you through the job
+• Write it down once: the day's log moves the engine hours on, and the next oil change with them
+• The people who help you run her use it too, on their own devices, and they don't pay
+• Arrange it your way, and change it when your boating changes
+• $9.99 a year after a free month, for every boat you have. No account, your records stay in your own iCloud, and they still open if you stop paying
+
+I'm Rick, and I live aboard. I've been a Royal Navy officer and a USCG-credentialed Master Mariner, and I built Boat Manager to keep every boat I've owned or served on in one place. It has been refined over several thousand miles under way. The boat in the pictures is my own, Otter.
+
+WHAT NEEDS DOING, AND WHEN?
+• Maintenance due by date or by engine hours, whichever comes first
+• Start from over a hundred jobs, or attach the engine's manual and the maker's maintenance table becomes your jobs (iOS 27 and Apple Intelligence)
+• Your gear pinned on the boat's own drawings: a pin turns red when its job is overdue
+• Open a job and work through it: the part number, how many are aboard, the tools and the steps
+• Hands greasy, or full? Talk to it: "part number", "light on", "done" and "next"
+• A spare that runs low goes on the shopping list
+• A troubleshooting guide for when something's wrong
+• Every job you finish goes into the boat's history, a PDF for a buyer or a surveyor
+
+A LOG YOU'LL WANT TO READ AGAIN
+• Each day's run with distance, speed, engine hours and your notes. Position, weather and tides go in for you
+• Under way, one tap logs a bridge, a lock or sails up
+• Every passage on a map or a calendar, fuel burned and range left, and USCG sea service (CG-719S)
+
+WHAT DOES THE BOAT REALLY COST?
+• The last twelve months on one screen, and what's coming
+• Running costs kept apart from the big replacements, and every figure a tap from its bill
+• Recurring bills, receipts read in when you share them, and PDF or CSV for your taxes
+
+RUN THE BOAT TOGETHER
+• A partner aboard, friends doing the Loop, race crew fixing what broke
+• They find the spare, pay for the fuel, tick off the shopping list and record the jobs they did
+• It's still the captain's log: you choose who writes in it, and each entry says whose it is
+
+ALSO IN BOAT MANAGER
+• Going somewhere: the next few weeks planned, with stops, fuel, weather on arrival and the cost
+• Before you go: weather and alerts, the tide, the tanks and what's due on one screen
+• Float plans to send ashore and, in US waters, Notices to Mariners leg by leg
+• Safety: run the USCG Vessel Safety Check yourself, and a Safety Plan for anyone new aboard
+• Papers: registration, insurance and manuals to hand, with a reminder before anything expires
+• Finding things: type "impeller" for the spare, how many are aboard and the locker it's in
+• Any boat: sail or power, a centre console or a trawler, one or several. Old spreadsheets come in from CSV
+
+Free for a month, then $9.99 a year or $0.99 a month, billed through your Apple Account and cancellable at any time.
+
+Note: the emergency and float-plan features are aids, not a substitute for a VHF/DSC radio, an EPIRB, or leaving a float plan with someone ashore.
+
+Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Privacy Policy: https://boatmanager.app/privacy
+Support & Feedback: support@boatmanager.app | https://boatmanager.app/help
