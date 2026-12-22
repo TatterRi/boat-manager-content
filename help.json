@@ -88,7 +88,7 @@
     "question" : "Whats under Crew?"
   },
   {
-    "answer" : "Waypoints has two tabs: Waypoints, the places you log, and Voyages, the trips you plan (see \"What are Voyages?\").\n\nWaypoints are the ports of call for your logbooks. \n\n• They can be imported from your chart plotter using the industry standard GPX format or CSV files. \n\n• Favorite waypoints can be selected. They then show at the top of the list, as does the waypoint selected as the Homeport in the Settings form.\n\nYou can populate the Waypoint Latitude and Longitude from Apple Maps. Press the 'Open Maps' button. Select a location on the map or create a pin. On the left of the screen is a section titled \"Coordinates\". Long press on that and select Copy.\n\nWhen you go back to the Boat Manager App you will be asked to allow Paste. Allow Paste. A button above the map will be enabled to Paste the coordinates into the Waypoints fields. Save the waypoint.",
+    "answer" : "Waypoints has two tabs: Waypoints, the places you log, and Voyages, the trips you plan (see \"What are Voyages?\"). Waypoints itself has My Places and a Directory of locks, bridges and marinas (see \"Where do I find locks, bridges and marinas?\").\n\nWaypoints are the ports of call for your logbooks. \n\n• They can be imported from your chart plotter using the industry standard GPX format or CSV files. \n\n• Favorite waypoints can be selected. They then show at the top of the list, as does the waypoint selected as the Homeport in the Settings form.\n\nYou can populate the Waypoint Latitude and Longitude from Apple Maps. Press the 'Open Maps' button. Select a location on the map or create a pin. On the left of the screen is a section titled \"Coordinates\". Long press on that and select Copy.\n\nWhen you go back to the Boat Manager App you will be asked to allow Paste. Allow Paste. A button above the map will be enabled to Paste the coordinates into the Waypoints fields. Save the waypoint.",
     "category" : "2. First Use",
     "imageName" : "mappin.and.ellipse",
     "isSysImg" : true,
@@ -176,7 +176,7 @@
     "question" : "Attachments"
   },
   {
-    "answer" : "Yes. From Files, Photos, Mail or anywhere with a Share button, choose Boat Manager. The app opens with the file ready to save and asks what to attach it to:\n\n• Boat Document — filed with the boat's papers.\n• New ToDo — a new to-do with the picture attached.\n• Expense — a receipt or invoice with its cost (see Where do I file a receipt or invoice?).\n• Equipment, Maintenance Task, Waypoint or Crew — attached to one you pick.\n\nPDFs, pictures, contact cards and text are accepted. Text, such as words selected in an email or a note, is asked about first: a to-do or several, shopping list items, an expense, a paper, a note on equipment, a new spare, tool or equipment, a voyage stop's note or a checklist (see How do I get an email into Boat Manager?).",
+    "answer" : "Yes. From Files, Photos, Mail or anywhere with a Share button, choose Boat Manager. The app opens with the file ready to save and asks what to attach it to:\n\n• Boat Document — filed with the boat's papers.\n• New ToDo — a new to-do with the picture attached.\n• Expense — a receipt or invoice with its cost (see Where do I file a receipt or invoice?).\n• Equipment, Maintenance Task, Waypoint or Crew — attached to one you pick.\n\nSeveral photos at once are shown in one list, each with the log for the day it was taken. Change where any of them goes, or leave it out, then Save. A photo from a day with no log is kept in Papers.\n\nPDFs, pictures, contact cards and text are accepted. Text, such as words selected in an email or a note, is asked about first: a to-do or several, shopping list items, an expense, a paper, a note on equipment, a new spare, tool or equipment, a voyage stop's note or a checklist (see How do I get an email into Boat Manager?).",
     "category" : "2. First Use",
     "imageName" : "square.and.arrow.down",
     "isSysImg" : true,
@@ -640,7 +640,7 @@
     "question" : "Log Notes"
   },
   {
-    "answer" : "Yes. A log, and a waypoint, opens on its chart. Tap Edit, then Add Photo in the chart's corner to choose a photo or take one.\n\nThe photo then shows as a thumbnail in that corner: tap it to swap the photo and the chart, and the expand button to see it full screen. While editing, the ⋯ menu on the photo replaces or deletes it.",
+    "answer" : "Yes. A log, and a waypoint, opens on its chart. Tap Edit, then Add Photo in the chart's corner to choose a photo or take one.\n\nThe photo then shows as a thumbnail in that corner: tap it to swap the photo and the chart, and the expand button to see it full screen. While editing, the ⋯ menu on the photo replaces or deletes it.\n\nA photo you've already taken can also come in from the + menu: Photo, then Choose From Photos on a phone. The log for the day it was taken is offered first.",
     "category" : "5.3 Logs",
     "imageName" : "photo",
     "isSysImg" : true,
@@ -896,7 +896,7 @@
     "question" : "How do I export my data?"
   },
   {
-    "answer" : "Go to Settings > Data Import And Export > CSV Import.\n\nTo bring back a whole export, choose All and pick every file from one Export All at once. They are imported in the order their links need, so the vendor, place or library job a record names is found, not made a second time.\n\nOne table at a time? Import them in the order shown on the screen: a record's boat, papers, places and vendors before the record itself.\n\nBringing records in from your own spreadsheets? Pick a table and save its Blank Template: a header row and one example row. Copy the example row for each record, fill in what you know, delete the example, and import it. Expenses have their own Blank Template: one row per cost, with the category as the Expenses screen names it.\n\nIf a row in a file can't be read, the import stops at that row and says which one; the rows before it are imported.",
+    "answer" : "Go to Settings > Data Import And Export > CSV Import.\n\nTo bring back a whole export, choose All and pick every file from one Export All at once. They are imported in the order their links need, so the vendor, place or library job a record names is found, not made a second time.\n\nOne table at a time? Import them in the order shown on the screen: a record's boat, papers, places and vendors before the record itself.\n\nBringing records in from your own spreadsheets? Pick a table and save its Blank Template: a header row and one example row. Copy the example row for each record, fill in what you know, delete the example, and import it. Expenses have their own Blank Template: one row per cost, with the category as the Expenses screen names it.\n\nImporting needs a subscription, or your free month. If yours has ended, Import shows a lock; exporting always works.\n\nIf a row in a file can't be read, the import stops at that row and says which one; the rows before it are imported.",
     "category" : "9. Settings",
     "imageName" : "tray.and.arrow.down",
     "isSysImg" : true,
@@ -1088,7 +1088,7 @@
     "question" : "What does the orange mark mean?"
   },
   {
-    "answer" : "When insurance, documentation, a document or a spare is renewed, open its reminder (tap the date line under its expiry) and choose Renewed. Enter the new expiry; it's a year on to start with.\n\nThe record takes the new date, and the same reminder moves forward with its alert as far ahead as before, opened again if it was ticked off. You can also just change the expiry date on the record: its reminder follows when you save.",
+    "answer" : "When insurance, documentation, a paper, a license or a spare is renewed, open its reminder (tap the date line under its expiry) and choose Renewed. A paper has Renewed… on its own page too. Enter the new expiry; it's a year on to start with.\n\nThe record takes the new date, and the same reminder moves forward with its alert as far ahead as before, opened again if it was ticked off. You can also just change the expiry date on the record: its reminder follows when you save.\n\nFor a paper, and for the boat's insurance, documentation and registration, you can do the rest at the same time:\n• New Paper: add the new policy or certificate. It takes the old one's place, and last year's is kept in Papers, set aside.\n• The date in Specs moves with it, if the paper is for one of those.\n• Cost: what you paid goes in Expenses, with the new paper as its receipt. Leave it empty if a recurring cost already covers it.\n\nAll three are optional.",
     "category" : "5. Boats",
     "imageName" : "arrow.clockwise",
     "isSysImg" : true,
@@ -1112,7 +1112,7 @@
     "question" : "Do my to-dos show in Apple Reminders?"
   },
   {
-    "answer" : "Voyages, the second tab under Waypoints, plans where the boat goes over the coming weeks and months: the stops, the days between them, and what the trip will cost and burn.\n\n• New Voyage starts one. Add Stop adds a port, from your saved waypoints or anywhere on the map. Hold a Day and Leave a Day Early move the dates.\n• Each stop can carry its dockage and contact, a note, a fuel stop and whether it's booked. Totals, cost by month and the longest day are worked out from your boat's figures as you go.\n• Duplicate as Alternative copies a voyage to try another route; Compare sets them side by side.\n• Send to Calendar adds the stops to a calendar, and Show My Calendar Beside the Voyage shows what else is on.\n• Share as Text, View as PDF and Export Spreadsheet (CSV) send it on. Paste Rows from a Spreadsheet brings in a plan you already have.\n\nVoyages are for planning only, not for navigation.\n\nThe same voyages are in VoyagePlan, our free voyage-planning app, for crew or family who don't use Boat Manager.",
+    "answer" : "Voyages, the second tab under Waypoints, plans where the boat goes over the coming weeks and months: the stops, the days between them, and what the trip will cost and burn.\n\n• New Voyage starts one. Add Stop adds a port, from your saved waypoints or anywhere on the map. Hold a Day and Leave a Day Early move the dates.\n• Each stop can carry its dockage and contact, a note, a fuel stop and whether it's booked. Totals, cost by month and the longest day are worked out from your boat's figures as you go.\n• Duplicate as Alternative copies a voyage to try another route; Compare sets them side by side.\n• Locks and Bridges lists those on the way, with any planned closure (see \"Which locks and bridges are on my voyage?\").\n• Send to Calendar adds the stops to a calendar, and Show My Calendar Beside the Voyage shows what else is on.\n• Share as Text, View as PDF and Export Spreadsheet (CSV) send it on. Paste Rows from a Spreadsheet brings in a plan you already have.\n\nVoyages are for planning only, not for navigation.\n\nThe same voyages are in VoyagePlan, our free voyage-planning app, for crew or family who don't use Boat Manager.",
     "category" : "7. Waypoints",
     "imageName" : "point.bottomleft.forward.to.point.topright.scurvepath",
     "isSysImg" : true,
@@ -1192,7 +1192,7 @@
     "question" : "Can I arrange the screens?"
   },
   {
-    "answer" : "Find, in the bar, searches the whole boat at once: the log, gear, spares, papers (what they say, too), jobs, people and places. Your words can come in any order: oil change finds Change Engine Oil. Jobs include each piece of equipment's own, which open on their page. Narrow it with the choices at the top, and tap a result to open it.\n\nThe Boat group finds the boat's own numbers and particulars by the words you'd use for them, such as coast guard number, documentation, MMSI or bridge clearance. Tap one to copy it.\n\nIt also answers what you're asked on the radio or the phone:\n• tow, BoatUS or Sea Tow: the towing dispatch numbers, with your membership number and a button to call.\n• EPIRB, PLB or beacon: the beacon IDs recorded for float plans, yours and the boat's.\n• engine, hours or generator: what the engines are and their hours.\n• serial, with the equipment's name (port engine serial): its serial number. A tap copies it.\n• cruising, speed or burn: the cruising speed, rpm and fuel burn from Specs.\n• membership, Safe Harbor or Great Loop: your memberships from Me › Memberships.\n• emergency: your emergency contact.\n\nCancel, beside the field while you type, clears the words and puts the keyboard away.",
+    "answer" : "Find, in the bar, searches the whole boat at once: the log, gear, spares, papers (what they say, too), jobs, people and places. It also looks in the Directory of locks and bridges, and asks Apple Maps for marinas. Your words can come in any order: oil change finds Change Engine Oil. Jobs include each piece of equipment's own, which open on their page. Narrow it with the choices at the top, and tap a result to open it.\n\nThe Boat group finds the boat's own numbers and particulars by the words you'd use for them, such as coast guard number, documentation, MMSI or bridge clearance. Tap one to copy it.\n\nIt also answers what you're asked on the radio or the phone:\n• tow, BoatUS or Sea Tow: the towing dispatch numbers, with your membership number and a button to call.\n• EPIRB, PLB or beacon: the beacon IDs recorded for float plans, yours and the boat's.\n• engine, hours or generator: what the engines are and their hours.\n• serial, with the equipment's name (port engine serial): its serial number. A tap copies it.\n• cruising, speed or burn: the cruising speed, rpm and fuel burn from Specs.\n• membership, Safe Harbor or Great Loop: your memberships from Me › Memberships.\n• emergency: your emergency contact.\n\nCancel, beside the field while you type, clears the words and puts the keyboard away.",
     "category" : "3. Navigation",
     "imageName" : "magnifyingglass",
     "isSysImg" : true,
@@ -1264,7 +1264,7 @@
     "question" : "What is an As Required job?"
   },
   {
-    "answer" : "Yes, by GPX. On a voyage, Share › Export Route (GPX) writes its stops in order as one route, for a chartplotter, Aqua Map or any navigation app.\n\nThe other way: + › Import GPX Route on Voyages makes a voyage from a file, and Add Stop › Import GPX Route… adds a file's stops to the voyage you're in, after asking. A route's points are passed through, with a night only at the last one; a file of waypoints gets a night at each. A file with only a track says so: tracks aren't imported.",
+    "answer" : "Yes, by GPX. On a voyage, Share › Export Route (GPX) writes its stops in order as one route, for a chartplotter, Aqua Map or any navigation app.\n\nThe other way: open a .gpx file in Boat Manager from another app, or + › Import GPX Route on Voyages, and it makes a voyage, and Add Stop › Import GPX Route… adds a file's stops to the voyage you're in, after asking. A route's points are passed through, with a night only at the last one; a file of waypoints gets a night at each. A file with only a track says so: tracks aren't imported.",
     "category" : "7. Waypoints",
     "imageName" : "point.bottomleft.forward.to.point.topright.scurvepath",
     "isSysImg" : true,
@@ -1392,7 +1392,7 @@
     "question" : "Does my boat need a waste management plan?"
   },
   {
-    "answer" : "Yes. More › This Boat › Your Fields. Add fields to equipment (all of it, or only some types), to the boat (they show on Specs) and to log entries: text, a number with a unit, a date, yes or no, or a choice from a list. They're set up for each boat, and Copy from Another Boat brings another boat's over. Find searches them, and an equipment's fields go in its report.",
+    "answer" : "Yes. More › This Boat › Your Fields. A field is text, a number with a unit, a date, yes or no, or a choice from a list. Find searches them.\n\n• On the boat, equipment, spares, tools, tackle, papers and log entries: these belong to the boat, so your crew see them too. A field can be on all your equipment, or only some types. Copy from Another Boat brings another boat's over.\n• On crew, waypoints and vendors: these are yours, on all your boats.\n\nAn equipment's fields go in its report. Make It Yours, in Me, has them as its first step.",
     "category" : "9. Settings",
     "imageName" : "slider.horizontal.below.rectangle",
     "isSysImg" : true,
@@ -1432,7 +1432,7 @@
     "question" : "How do I pin a job so it stays in sight?"
   },
   {
-    "answer" : "Both are on a job's page.\n\n• Skip This Time: you're not doing it this time. Its interval starts again from today (by hours, from today's reading) with nothing logged, and it shows as Skipped with the date, never as done. Logging it later counts as usual. Undo Skip puts it back to the last time it was really done.\n• Set Aside Until Next Logged: you know it's due and don't want to be told. It leaves the dashboard's counts and the season plan, but its clock keeps running from the last time it was done. Logging it brings it back; so does Bring Back on its page.",
+    "answer" : "Both are under Not Now on a job's page.\n\n• Skip This Time: you're not doing it this time. Its interval starts again from today (by hours, from today's reading) with nothing logged, and it shows as Skipped with the date, never as done. Logging it later counts as usual. Undo Skip puts it back to the last time it was really done.\n• Set Aside Until Next Logged: you know it's due and don't want to be told. It leaves the dashboard's counts and the season plan, but its clock keeps running from the last time it was done. Logging it brings it back; so does Bring Back on its page.",
     "category" : "8. Maintenance",
     "imageName" : "forward.end",
     "isSysImg" : true,
@@ -1712,7 +1712,7 @@
     "question" : "I added oil to both engines. How do I log it?"
   },
   {
-    "answer" : "Start Work takes you through upkeep jobs one at a time, on a dark screen made for the engine room. It's on the new screens.\n\nTo begin: tap Start Work in Upkeep › Do the Work and choose where you're working, or open a piece of equipment in Gear and tap Start Work Here. Upkeep's + has it too.\n\nBefore you go down, one page gets you ready:\n• Tick the jobs you mean to do. Those overdue or due soon are listed.\n• Take With You lists the parts and tools those jobs need. Tick each as it goes in the bag. Add What's Short to the Shopping List adds any part you don't have enough of.\n• Read the Hours: check the engine hours at the helm on the way past. Each job you mark done is logged at these hours.\n• Before You Start lists each job's own reminders, such as battery switch off or seacock closed.\n\nThen tap Start. Each job has its own screen with its parts, tools, steps and, where a manual is attached, a Manual button that opens at the page. Along the bottom are the Torch, Stop or skip, and Done. Done logs the job, as Log It Now would, and moves to the next. The bars at the top show how far you are; tap them for the whole list. The type button at the top makes the type larger, for when the phone is propped up out of reach.\n\nWhile you work:\n• Note keeps a note on the job when it's marked done.\n• Found Something makes a to-do on that equipment, for the chafed hose or weeping clamp you spot.\n• Had to Go Back For records the tool you had to climb out for, and puts it on that job's list for next time.\n\nAfter the last job, Before You Leave lists what to check on the way out, what was done and what was skipped.",
+    "answer" : "Start Work takes you through upkeep jobs one at a time, on a dark screen made for the engine room. It's on the new screens.\n\nTo begin: tap Start Work in Upkeep › Do the Work and choose where you're working, or open a piece of equipment in Gear and tap Start Work Here. Upkeep's + has it too.\n\nBefore you go down, one page gets you ready:\n• Tick the jobs you mean to do. Those overdue or due soon are listed.\n• Take With You lists the parts and tools those jobs need. Tick each as it goes in the bag. Add What's Short to the Shopping List adds any part you don't have enough of.\n• Read the Hours: check the engine hours at the helm on the way past. Each job you mark done is logged at these hours.\n• Before You Start lists each job's own reminders, such as battery switch off or seacock closed.\n\nThen tap Start. Each job has its own screen with its parts, tools, steps and, where a manual is attached, a Manual button that opens at the page. Along the bottom are the Flashlight, Stop or skip, and Done. Done logs the job, as Log It Now would, and moves to the next. The bars at the top show how far you are; tap them for the whole list. The type button at the top makes the type larger, for when the phone is propped up out of reach.\n\nWhile you work:\n• Note keeps a note on the job when it's marked done.\n• Found Something makes a to-do on that equipment, for the chafed hose or weeping clamp you spot.\n• Had to Go Back For records the tool you had to climb out for, and puts it on that job's list for next time.\n\nAfter the last job, Before You Leave lists what to check on the way out, what was done and what was skipped.",
     "category" : "5.4 Upkeep",
     "imageName" : "wrench.and.screwdriver",
     "isSysImg" : true,
@@ -1720,7 +1720,7 @@
     "question" : "What is Start Work?"
   },
   {
-    "answer" : "Yes. On the work screen, tap the microphone at the top to turn voice commands on. The first time, your device asks to use the microphone and speech recognition. Nothing is recorded or kept.\n\nSay a command by itself, as a short phrase:\n• “Done” marks the job done and logs it.\n• “Next” and “back” move between jobs.\n• “Skip” passes over the job, and “stop” or “cancel” stops it part way.\n• “Undo” takes back the last Done.\n• “Read the steps”, “parts”, “part number” and “tools” read them aloud.\n• “What's next?” or “repeat” says the job again.\n• “Torch on” and “torch off”, or “light on” and “light off”.\n• “Note”, then what you want kept: “Note the aft clamp is weeping.”\n• “Stop listening” turns the microphone off.\n\nOnly a phrase that is a command does anything, so talking while you work is safe: “I'm nearly done with this one” is ignored. A phrase it heard but didn't take as a command shows on the screen for a moment.\n\nIt works best with the engines off. Every command has a button that does the same.",
+    "answer" : "Yes. On the work screen, tap the microphone at the top to turn voice commands on. The first time, your device asks to use the microphone and speech recognition. Nothing is recorded or kept.\n\nSay a command by itself, as a short phrase:\n• “Done” marks the job done and logs it.\n• “Next” and “back” move between jobs.\n• “Skip” passes over the job, and “stop” or “cancel” stops it part way.\n• “Undo” takes back the last Done.\n• “Read the steps”, “parts”, “part number” and “tools” read them aloud.\n• “What's next?” or “repeat” says the job again.\n• “Flashlight on” and “flashlight off”, or “light on” and “light off”.\n• “Note”, then what you want kept: “Note the aft clamp is weeping.”\n• “Stop listening” turns the microphone off.\n\nOnly a phrase that is a command does anything, so talking while you work is safe: “I'm nearly done with this one” is ignored. A phrase it heard but didn't take as a command shows on the screen for a moment.\n\nIt works best with the engines off. Every command has a button that does the same.",
     "category" : "5.4 Upkeep",
     "imageName" : "mic",
     "isSysImg" : true,
@@ -1904,7 +1904,7 @@
     "question" : "How do I plan a job the yard or a mechanic does?"
   },
   {
-    "answer" : "The Record opens History, in Upkeep. It shows what upkeep has cost and what has been done: how many jobs are kept up, the costliest equipment, and equipment with more than one fault in two years. Each figure taps through to its jobs. Choose Everything, the last year, 3 years or 5 years.\n\nMake the Maintenance Record makes a PDF of every job logged, by equipment, with its make, model and serial: for a surveyor, an insurer or a buyer. The captain can choose Show Costs.",
+    "answer" : "The Record opens History, in Upkeep. It shows what upkeep has cost and what has been done: how many jobs are kept up, the costliest equipment, and equipment with more than one fault in two years. Each figure taps through to its jobs. Choose Everything, the last year, 3 years or 5 years.\n\nMake the Maintenance Record makes a PDF of every job logged, by equipment, with its make, model and serial: for a surveyor, an insurer or a buyer. The captain can choose Show Costs.\n\nUpgrades & Replacements and Listing Details are here too (see \"How do I get my boat ready to sell?\").",
     "category" : "5.4 Upkeep",
     "imageName" : "chart.bar.doc.horizontal",
     "isSysImg" : true,
@@ -1974,5 +1974,61 @@
     "isSysImg" : true,
     "order" : 30,
     "question" : "Can I change a job in a book?"
+  },
+  {
+    "answer" : "Waypoints › Directory, beside My Places. It has the locks and bridges of 20 waterways: the Atlantic ICW, the Dismal Swamp and Okeechobee routes, the New York canals, the Hudson, New Jersey, the C&D Canal, the Gulf ICW, the Illinois Waterway, and the locks of the inland rivers the Great Loop uses. Bridges on those rivers aren't listed, as no table gives their heights, and Canada isn't listed yet. Find searches it too.\n\nThose near you come first, with marinas from Apple Maps, then every waterway. A waterway's page lists its places in mile order: All, Locks, Fixed or Opening. Map shows them all.\n\nA place's page has its phone number and VHF channel where they're published, its opening rule, planned closures, the Notices to Mariners near it and its sources. Save as Waypoint keeps it with your places.\n\nThe Directory comes from published sources and can be out of date. Check the official notices and the board at the bridge.",
+    "category" : "7. Waypoints",
+    "imageName" : "water.waves",
+    "isSysImg" : true,
+    "order" : 10,
+    "question" : "Where do I find locks, bridges and marinas?"
+  },
+  {
+    "answer" : "A bridge's page shows its charted clearance beside your boat's air draft, with the feet between them. Set the air draft in Specs, and measure it with antennas and lights up.\n\nIt doesn't tell you the boat fits. The water can stand higher than the chart allows for, after rain, with the wind or on a big tide, and where no clearance has been published the page says so. Read the clearance board as you approach.",
+    "category" : "7. Waypoints",
+    "imageName" : "ruler",
+    "isSysImg" : true,
+    "order" : 11,
+    "question" : "Will my boat fit under a bridge?"
+  },
+  {
+    "answer" : "Open the voyage and tap Locks and Bridges. They're listed in order along the way you've drawn, with the lowest fixed bridge, and any lock due to be shut when you're there comes first.\n\nA leg with no way drawn is a straight line between its stops, so only what's near that line is listed, and no lowest bridge is given. Import a GPX route to list what's on the way itself.\n\nWhen you've called or looked, open the lock or bridge and tap I Checked This: Open, Restricted, Closed or A Note. It's kept on this voyage with your name and the date, for the crew to see. Another voyage starts with none.\n\nVoyages are for planning only, not for navigation.",
+    "category" : "7. Waypoints",
+    "imageName" : "point.topleft.down.to.point.bottomright.curvepath",
+    "isSysImg" : true,
+    "order" : 12,
+    "question" : "Which locks and bridges are on my voyage?"
+  },
+  {
+    "answer" : "Tap Not Now on the job's page:\n• Wait for the Hours: for a job due by the calendar but not by its hours. Its months are let go this once, and it comes back at its hours.\n• Remind Me Later: it comes back on the day you choose, or sooner if its hours run out first.\n• Skip This Time: its interval starts again from today. It shows as skipped, never as done.\n• Set Aside Until Next Logged: out of the dashboard's counts, with no day to come back.\n\nBring Back on the same page undoes any of them.",
+    "category" : "5.4 Upkeep",
+    "imageName" : "clock.arrow.circlepath",
+    "isSysImg" : true,
+    "order" : 21,
+    "question" : "A job is due but I don't want to do it yet. What do I do?"
+  },
+  {
+    "answer" : "Upkeep › History › The Record:\n• Upgrades & Replacements: the app suggests lines from the boat's history, and nothing goes on the list until you add it. Write a Line adds work that isn't in the log, such as a previous owner's.\n• Listing Details: what a broker or a listing site asks for, from your specs, equipment and upgrades, as a PDF or text. It says what's still missing. It has no price, and never the hull, registration, MMSI, serial or policy numbers.\n• Make the Maintenance Record: every job logged, by equipment.",
+    "category" : "5.4 Upkeep",
+    "imageName" : "list.clipboard",
+    "isSysImg" : true,
+    "order" : 22,
+    "question" : "How do I get my boat ready to sell?"
+  },
+  {
+    "answer" : "Yes. On a piece of equipment's page, tap Edit and choose the spare for its belts, impellers, filters, oil or zincs. The page then shows how many you have aboard and where they're stowed.\n\nTo take a link off, tap Edit and then ⊖ on its row. That unlinks it; the spare itself stays.",
+    "category" : "5.2 Gear & Spares",
+    "imageName" : "shippingbox",
+    "isSysImg" : true,
+    "order" : 15,
+    "question" : "Can I link a belt or impeller to my spares?"
+  },
+  {
+    "answer" : "A guide to everything you can change to suit you: your own fields, the main screen, the Helm, Upkeep, pages and forms, lists and buttons, and the look. Tap your picture, top right, then Make It Yours. Come back to it any time.\n\nBoat Setup, Step by Step is for the boat itself: the captain's details, engines, home port, units, crew and reminders. It's in This Boat.",
+    "category" : "9. Settings",
+    "imageName" : "paintbrush.pointed",
+    "isSysImg" : true,
+    "order" : 24,
+    "question" : "What is Make It Yours?"
   }
 ]
