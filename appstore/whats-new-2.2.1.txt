@@ -27,6 +27,9 @@ An equipment page's belts, impellers, filters and zincs link to your spares, and
 PHOTOS YOU'VE ALREADY TAKEN
 Share several photos to Boat Manager at once and each is matched to the log for the day it was taken, or kept in Papers if there isn't one. On a phone, Photo in the + menu also has Choose From Photos.
 
+VESSEL SAFETY CHECK, ON THE CURRENT FORM
+The USCG Vessel Safety Check follows the Coast Guard Auxiliary's current form (ANSC 7012, 03-25): the engine cutoff switch is item 15, item 8 no longer asks for a bell, and fire extinguishers are counted as 5-B and 20-B. Your lists are brought up to date where they are. Anything you changed in them stays, and past checks are as you recorded them.
+
 SMALLER THINGS
 Upkeep's History shows what each job cost. A drawing can be set aside. Above the Gear list, the Boat Map shows only where the gear listed is kept. What's Here marks its places on the voyage map. While a spare or a piece of equipment is being edited, each linked row has a button to unlink it. Specs has room for accommodation, title and taxes.
 
