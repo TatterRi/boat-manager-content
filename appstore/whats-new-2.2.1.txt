@@ -1,0 +1,28 @@
+Locks, bridges and marinas for the waterways of the Great Loop. Jobs that can wait for their hours. A renewed policy that files itself. And more of the app that you can make your own.
+
+LOCKS AND BRIDGES
+Waypoints has a Directory beside My Places: the locks and bridges of 20 waterways, on the East Coast, the New York canals, the Gulf and the inland rivers of the Great Loop. Each bridge shows its charted clearance, where one is published, beside your boat's air draft, with the feet between them. Search it, see it on a map, or save a place as a waypoint. A guide, not a chart: check the clearance board as you approach.
+
+LOCKS AND BRIDGES ON YOUR VOYAGE
+A voyage lists the locks and bridges along the way you've drawn, in order, with the lowest fixed bridge and any closure planned for the day you're there. Tap I Checked This on one to keep what you found, with your name and the date. A route exported as GPX by another app opens in Voyages.
+
+MARINAS IN FIND
+Find and the Directory list marinas from Apple Maps, each with its phone number and website. Save one as a waypoint, or add it to a voyage.
+
+MAKE IT YOURS
+A guide in Me to everything you can change: your own fields, the main screen, the Helm, pages, forms and lists. Your Fields now go on spares, tools, tackle and papers, and on crew, waypoints and vendors, as well as equipment. Boat Setup, in This Boat, takes a captain through the boat itself a step at a time.
+
+NOT NOW
+A job that's due by the calendar but not by its hours can wait for the hours. Or be reminded later, skip it this time, or set it aside. A job's page has its actions together in one band, with tiles you choose.
+
+RENEWED TAKES THE NEW PAPER
+Renew your insurance or registration and add the new paper there and then. It takes the old one's place, last year's is set aside, the date in Specs and the reminder move with it, and the cost goes to Expenses.
+
+UPGRADES AND LISTING DETAILS
+The Record suggests the boat's upgrades and replacements from its history, for you to confirm. Listing Details gathers what a broker asks for into a PDF: specs, accommodation, equipment and upgrades. Your registration, serial and policy numbers are left out.
+
+PARTS LINKED TO YOUR SPARES
+An equipment page's belts, impellers, filters and zincs link to your spares, and show how many are aboard and where.
+
+FIXES
+On iOS 18 to 26 the app could freeze as it opened after the device had restarted. Weather at the last logged place could show another place's alerts. A job put off could stay in Overdue. Text typed on a page being edited could be lost when a list was opened over it. Old backups and exports are cleared away instead of filling the device.
