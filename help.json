@@ -1944,6 +1944,30 @@
     "question" : "What are Notices to Mariners on the Helm?"
   },
   {
+    "answer" : "If your boat's instruments are on her Wi-Fi through a gateway, the Helm can show the wind as they read it. It works with an Actisense W2K-2, or any gateway that sends NMEA 0183 or N2K ASCII over TCP. It's on the new screens.\n\nTo set it up:\n1 Join the boat's Wi-Fi.\n2 On the Helm, tap Arrange… and then Live Wind…. It's also in Tile Choices…, and the captain has it in This Boat.\n3 Choose the gateway and type its address. For a W2K-2 that's the address you open its own page at. Any other gateway needs its port too.\n4 Tap Connect. It says Connected, with the wind, once it's reading.\n\nThe Wind tile then shows the speed, the direction it's from and the highest gust in the last 10 minutes. Tap it for the full page, with the true and apparent dials and their graphs. The gear at the top of that page opens the setup again, for magnetic or true directions, needle damping, and which squares and graphs it shows.\n\nSet it up on each device you want it on: it doesn't follow you through iCloud, because a gateway can serve only a few devices at once. Boat Manager only listens. It changes nothing on the gateway or the boat.",
+    "category" : "3. Navigation",
+    "imageName" : "wind",
+    "isSysImg" : true,
+    "order" : 26,
+    "question" : "How do I put my boat's own wind on the Helm?"
+  },
+  {
+    "answer" : "The tile says what's wrong:\n• Out of reach: this device can't reach the gateway. Check that you're on the boat's Wi-Fi and that the instruments are on. Under it is the last wind it heard, and how long ago. Tap the tile, then Try Again if it's there.\n• Signal lost: it was reading a moment ago and has stopped. It tries again by itself.\n• No wind data: it's connected, but no wind is coming from the instruments.\n• No heading: it has the wind's speed, but no compass heading to work out the direction from.\n• Apparent: there's no boat speed from a log or GPS, so it can't work out the true wind and shows the apparent wind instead.\n\nIf the W2K-2 won't take another device, set one of its data servers to N2K ASCII, then in Live Wind choose Other, by Port and use that server's port. It serves more devices than its own page does.\n\nIf there's no Wind tile at all, Live Wind isn't set up on this device yet, or the tile is switched off in the Helm's Arrange….",
+    "category" : "3. Navigation",
+    "imageName" : "wifi.exclamationmark",
+    "isSysImg" : true,
+    "order" : 27,
+    "question" : "Why doesn't the Wind tile show the wind?"
+  },
+  {
+    "answer" : "On the Helm, tap Arrange…, switch on Barometer and tap ✓. It's on the new screens, and it's off to begin with.\n\nThe tile shows the pressure and which way it's going, from steady to falling or rising very rapidly. It turns orange when the pressure is changing quickly, 3.6 millibars (about 0.11 inches) or more in three hours, as strong wind often follows.\n\nTap it for the full page, with the dial, how much the pressure has changed, and a graph of the last day and the day ahead. Set the Brass Hand leaves the brass hand where the pressure is now, so you can see how far it moves.\n\nThe pressure comes from the first of these that has it:\n• Your boat's instruments, if Live Wind is set up and they send it.\n• The barometer in your iPhone or iPad. iOS asks to allow Motion & Fitness the first time. A Mac and some iPads don't have one.\n• Apple Weather.\nPressure From, on the full page, picks one yourself.\n\nIf it doesn't agree with a barometer you trust, use Adjust on the full page, which is there when the reading is from your iPhone or iPad. Your iPhone or iPad reads its own only while the tile or the full page is open. Until it has a reading from three hours before, the change shown is usually Apple Weather's.",
+    "category" : "3. Navigation",
+    "imageName" : "barometer",
+    "isSysImg" : true,
+    "order" : 28,
+    "question" : "How do I add the barometer to the Helm?"
+  },
+  {
     "answer" : "On a piece of equipment's page, tap ••• › Read Its Label…, and take a picture of its nameplate or label. It reads the maker, model, serial number and year, for you to check before they're saved. On safety gear (a flare pack, an EPIRB, a life raft) it reads the expiry date too.",
     "category" : "5.2 Gear & Spares",
     "imageName" : "text.viewfinder",
