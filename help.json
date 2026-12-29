@@ -2134,5 +2134,13 @@
     "isSysImg" : true,
     "order" : 24,
     "question" : "What is Make It Yours?"
+  },
+  {
+    "answer" : "Yes. Boat Anchor is our free anchor alarm for iPhone and iPad. From version 1.1, with Boat Manager on the same device, it can fill in the day's log for you.\n\nOnce your anchor is down and its circle is set, tap Tell People in Boat Anchor, then Log It in Boat Manager. Boat Manager opens the log for the day you anchored, or starts one if there isn't one, on the boat you have open. It fills in:\n• Anchor, as where she's lying\n• The position of the anchor\n• The time you anchored, as your arrival\n• An Anchor down line in the narrative, unless there's one already\n\nIf a waypoint you've saved is right there, its name goes in as the port. If not, and you've moved since your last log, Save asks you for a name.\n\nCheck it, then tap Save. Nothing is kept until you do. Boat Anchor goes on watching the anchor meanwhile.\n\nIf the time isn't filled in, the anchor was already down when you started Boat Anchor, so it doesn't know when it went down. Put the time in yourself.\n\nIf the button says Update Boat Manager, you need 2.2.2 or later. It works on the new screens: on the classic ones, Boat Manager tells you to turn the new ones on in Settings. On a boat shared with you, you need to write its log.",
+    "category" : "5.3 Logs",
+    "imageName" : "book",
+    "isSysImg" : true,
+    "order" : 115,
+    "question" : "Can Boat Anchor fill in my log?"
   }
 ]
