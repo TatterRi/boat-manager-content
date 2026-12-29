@@ -1,0 +1,31 @@
+A Mac version that works like a Mac app. Gear and jobs for small open boats. And a Helm that keeps up when you leave it open.
+
+ON THE MAC
+The menus hold every page and everything you can add, with keyboard shortcuts. The Log, Upkeep's History, Expenses, Papers and Gear are tables: click a column to sort by it, and the record you pick shows beside the table. Forms have Cancel and Save at the foot, and Esc and Command-S work on all of them. The Mac now has the new screens only. If yours was on the classic ones, it opens on the new ones, with the same boats and records.
+
+SMALL OPEN BOATS
+What's Aboard? has a switch for an open boat with no cabin. It leaves out the seacocks, heads, shore power and other gear she's unlikely to have. A livewell, a trolling motor and a trailer have switches of their own, each with its maintenance jobs.
+
+WIND ON THE HELM
+If your boat's instruments are on her Wi-Fi through an NMEA 2000 or 0183 gateway, the Helm can show the wind as they read it: speed, direction and gust.
+
+A BRASS BAROMETER
+A Helm tile for the pressure and which way it's going, from your boat's instruments, your iPhone or iPad, or Apple Weather.
+
+FIND MY BOAT
+A page in More shows where your boat was last logged on a satellite map, how far away she is and in which direction. It goes by your log, not by a tracker.
+
+MARINAS ANYWHERE ON THE MAP
+Move the Directory map to next week's stop and tap Search This Area for the marinas there.
+
+PASTE AN EMAIL
+Copy an email, then tap + and Paste Email. Make it a to-do, an expense, a marina booking or a paper, with the dates and amounts read from it for you to check.
+
+WHAT'S MISSING FROM PAPERS
+A line at the top of Papers counts what's expired or close to it, engines with no manual, and receipts that aren't linked to anything.
+
+SAVE TELLS YOU WHAT'S MISSING
+Press Save, and it says what the form still needs. Boats insured for less than $50,000 are no longer asked about costs under $1,000.
+
+FIXES
+The Helm's Tides and Forecast tiles now keep up when you leave them open. On a boat with a long maintenance history, Boat Manager, Upkeep and Checklists open sooner. A form with something typed in it asks before it closes, and changing the date on a new fuel or log entry keeps what you've put in. Typing 40 in an amount box could make 400. A log entry's distance is worked out in the unit you chose. The Emergency message keeps your position, and the Helm says when weather warnings or Coast Guard notices couldn't be checked. A maintenance cost entered as an expense could be counted twice after setting up a new device or reinstalling; Data Health now lists any copies for you to check and delete. If the app stops responding, it offers next time to email us what it was stuck on, for you to read first.
